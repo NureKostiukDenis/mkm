@@ -6,11 +6,11 @@ Related:
 Date: 2026-11-08
 ---
 
-----
+---
 
->DATE: 2026-11-08
->Auto-Thinking
->ChatGPT
+> DATE: 2026-11-08
+> Auto-Thinking
+> ChatGPT
 
 Визначення тем дослідження у [[mkm/pz1/01_interest/GPT/NP-2|GPT NP-2]]: фокус на Java/Kotlin, багатопоточності, оптимізації та статичному аналізі коду за заданих ресурсних обмежень.
 
@@ -29,7 +29,7 @@ I need to define a defensible research topic for my Master's thesis.
 
 MY INTEREST PROFILE
 1. What areas interest me?
-Java/Kotlin, Python, concurrency, optimization, static program analysis, bug detection 
+Java/Kotlin, Python, concurrency, optimization, static program analysis, bug detection
 
 2. What problems do I see?
 Nothing
@@ -44,10 +44,10 @@ Nothing
 Experimental
 
 6. What topics am I not interested in?
-- Comparing GC-s 
-- Web 
+- Comparing GC-s
+- Web
 - generative AI
-- Energy efficiency 
+- Energy efficiency
 
 7. What are my constraints: time, GPU, API budget, access to respondents, data?
 Time: 6 months, 4 hours per day
@@ -60,9 +60,9 @@ Map the current research landscape around my interests.
 
 ---
 
->DATE: 2026-11-08
->gemini-4-argon-high
->Gemini
+> DATE: 2026-11-08
+> gemini-4-argon-high
+> Gemini
 
 Визначення тем дослідження у [[mkm/pz1/01_interest/Gemini/NP-2|Gemini NP-2]] за тим самим запитом у Gemini.
 
@@ -96,10 +96,10 @@ Nothing
 Experimental
 
 6. What topics am I not interested in?
-- Comparing GC-s 
-- Web 
+- Comparing GC-s
+- Web
 - generative AI
-- Energy efficiency 
+- Energy efficiency
 
 7. What are my constraints: time, GPU, API budget, access to respondents, data?
 Time: 6 months, 4 hours per day
@@ -112,9 +112,9 @@ Map the current research landscape around my interests.
 
 ---
 
->DATE: 2026-11-10
->antigravity-3.8-flash-high
->Gemini / CLI
+> DATE: 2026-11-10
+> antigravity-3.8-flash-high
+> Gemini / CLI
 
 Порівняння результатів [[GPT NP-2]] та [[Gemini NP-2]] у [[SN-1]] і виділення 8 спільних проблем.
 
@@ -161,9 +161,9 @@ Do not expose private chain-of-thought.
 
 ---
 
->DATE: 10.11.2026
->antigravity-3.8-flash-high 
->CLI 
+> DATE: 10.11.2026
+> antigravity-3.8-flash-high
+> CLI
 
 Створення промптів для критичного аналізу кожної з 8 проблем із [[SN-1]].
 
@@ -174,7 +174,7 @@ Do not expose private chain-of-thought.
 
 ```
 TASK
-Make Skeptical Promprts (Examples: @01_interest/Skeptical/SK-1.md , @01_interest/Skeptical/SK-2.md ) for all blueprints from @01_interest/Synthesis/SN-1.md . 
+Make Skeptical Promprts (Examples: @01_interest/Skeptical/SK-1.md , @01_interest/Skeptical/SK-2.md ) for all blueprints from @01_interest/Synthesis/SN-1.md .
 
 OUTPUT
 The same structure as in examples. Mark every file with identifiers as in example. Numeration is dedicated from blueprint num.
@@ -182,9 +182,9 @@ The same structure as in examples. Mark every file with identifiers as in exampl
 
 ---
 
->DATE: 2026-11-10
->antigravity-3.8-flash-high
->Gemini / CLI
+> DATE: 2026-11-10
+> antigravity-3.8-flash-high
+> Gemini / CLI
 
 Критичний розбір проблеми 4 у [[SK-4]]: пошук слабких місць та переформулювання теми.
 
@@ -223,17 +223,18 @@ Mark memory-based suggestions UNVERIFIED.
 
 ---
 
->DATE: 2026-11-10
->Auto
->Perplexity
+> DATE: 2026-11-10
+> Auto
+> Perplexity
 
 Пошук наукових робіт 2024–2026 років у [[PX-2]] за сформульованою темою блокування віртуальних потоків.
 
 Що взято для ланцюжка:
 Два факти з розділу «Explicit Gaps»:
+
 1. Систематичних оглядів щодо вразливості віртуальних потоків JVM немає.
 2. Немає експериментальних порівнянь блокування носіїв між JNI, FFM, сокетами та файлами.
-Обидва пункти передано в запит для [[CT-3]].
+   Обидва пункти передано в запит для [[CT-3]].
 
 Промпт:
 
@@ -291,13 +292,14 @@ Do not invent citations.
 
 ---
 
->DATE: 2026-11-10
->Auto
->Perplexity
+> DATE: 2026-11-10
+> Auto
+> Perplexity
 
 Пошук суперечностей у літературі щодо віртуальних потоків та перевірка виявлених прогалин у [[CT-3]].
 
 Що взято для ланцюжка:
+
 1. Оцінка стану досліджень FFM/JNI: доказів недостатньо (D — insufficient evidence).
 2. Вимоги до експерименту з розділу «What the gap requires»: порівняння версій JVM, JNI та FFM, зворотних викликів, файлів, сокетів, сліпу, кількості носіїв, конкурентності та часу блокування. Текст передано в [[GP-3]].
 
@@ -337,9 +339,9 @@ Finish:
 
 ---
 
->DATE: 2026-11-11
->Auto
->Perplexity
+> DATE: 2026-11-11
+> Auto
+> Perplexity
 
 Аналіз обмежень у знайдених публікаціях (Pandita 2024, ECMS 2025 та ін.) у [[GP-3]].
 
@@ -370,9 +372,9 @@ Source | Limitation | Future work | Gap type | Explicit/Infered | Evidence stren
 
 ---
 
->DATE: 2026-11-11
->Auto
->Perplexity
+> DATE: 2026-11-11
+> Auto
+> Perplexity
 
 Пошук робіт 2025–2026 років (ACM TACO, SAC, ASPLOS, OOPSLA) у [[SGP-3]], щоб перевірити, чи закрита ця проблема.
 
@@ -402,9 +404,9 @@ Final assessment:
 
 ---
 
->DATE: 2026-11-11
->gemini-3.8-flash-high
->Gemini / CLI
+> DATE: 2026-11-11
+> gemini-3.8-flash-high
+> Gemini / CLI
 
 Виділення та перевірка джерел із ланцюжка [[SGP-3]] для створення карток джерел у 04_sources/. Аналогічні дії виконано для [[GP-1]] та [[GP-2]].
 
@@ -412,6 +414,7 @@ Final assessment:
 Створено картки перевірених джерел (Src-1 ... Src-23), на які спирається опис проблеми.
 
 Промпт:
+
 ```
 ЗАДАЧА
 Виділи ключові джерела для ланцюжка дослідження @[05_gaps/SGP-3.md] .
@@ -430,9 +433,9 @@ Src-[1...N]
 
 ---
 
->DATE: 2026-11-11
->gemini-3.8-flash-high
->Gemini / CLI
+> DATE: 2026-11-11
+> gemini-3.8-flash-high
+> Gemini / CLI
 
 Заповнення картки прогалини в дослідженні [[GEC-3]] на основі [[GP-3]] та [[SGP-3]].
 
@@ -440,6 +443,7 @@ Src-[1...N]
 Опис причин блокування потоків через C ABI, збереження проблеми в Panama FFM та перелік 8 параметрів експерименту. Передано в [[TE-1]].
 
 Промпт:
+
 ```
 ЗАДАЧА
 Для @[05_gaps/GP-3.md] та @[05_gaps/SGP-3.md] проаналізуй та заповни за шаблном @[05_gaps/GEC-3.md] .
@@ -449,6 +453,7 @@ Src-[1...N]
 ```
 
 Шаблон `GEC-3`
+
 ```
 ---
 Date: 2026-11-11
@@ -462,8 +467,8 @@ Related:
   - "[[GP-3]]"
   - "[[SGP-3]]"
 Confidence: LOW/MEDIUM/HIGH
-Type: 
-Title: 
+Type:
+Title:
 ---
 # Контекст
 
@@ -486,9 +491,9 @@ Title:
 
 ---
 
->DATE: 2026-11-11
->gemini-4-argon-high
->Gemini
+> DATE: 2026-11-11
+> gemini-4-argon-high
+> Gemini
 
 Генерація трьох варіантів магістерської теми у [[TE-1]]: теоретичного (A), прикладного (B) та міждисциплінарного (C) з урахуванням обмежень на час і комп'ютер.
 
@@ -503,7 +508,7 @@ Act as a Master's thesis research design advisor.
 
 INPUT
 Research problems:
-The FFM/JNI boundary is underexplored experimentally.  
+The FFM/JNI boundary is underexplored experimentally.
 
 Verified gaps:
 Although native frames are identified as a remaining pinning source, the retrieved evidence does not compare JNI, Panama/FFM, file I/O, socket I/O, and synthetic sleep/blocking under controlled carrier-pool pressure.
@@ -557,9 +562,9 @@ For each provide:
 
 ---
 
->DATE: 2026-11-11
->gemini-3.8-flash-high
->Gemini / CLI
+> DATE: 2026-11-11
+> gemini-3.8-flash-high
+> Gemini / CLI
 
 Оформлення трьох тем за шаблоном на 30 пунктів в окремі файли: [[T-1]] (теоретична), [[T-2]] (інженерна) та [[T-3]] (міждисциплінарна).
 
@@ -611,3 +616,69 @@ For each provide:
 ```
 
 ---
+
+> DATE: 2026-12-05
+> gemini-4-neon-medium
+> Gemini / CLI
+
+Перенесення результатів зовнішнього рецензування (peer review) із CSV-файлів у `07_peer_review/` до відповідних підрозділів звіту `report/body.tex`.
+
+Що взято для ланцюжка:
+Оцінки, аргументи «за» і «проти», фактори сумніву від 4 рецензентів для тем A, B і C, а також зведену таблицю підсумкових рекомендацій (3 із 4 голосів за Тему B), додані до розділу `Peer review` у `report/body.tex`.
+
+Промпт:
+
+```
+ЗАДАЧА
+Перенеси відгуки до тем із csv файлів в відпвідіні праграфи.
+Де
+- Topic A - @[07_peer_review/First topic.csv]
+- Topic B - @07_peer_review/Second topic.csv
+- Topic C - @[07_peer_review/Third topic.csv]
+- Result - @[07_peer_review/Result.csv]
+
+РЕЗУЛЬТАТ
+Перенесені всі відгуки до тем до відповідних параграфів в @[report/body.tex] :
+- \subsection{Відгуки щодо теми A}
+- \subsection{Відгуки щодо теми B}
+- \subsection{Відгуки щодо теми C}
+```
+
+---
+
+> DATE: 2026-12-05
+> gemini-4-neon-medium
+> Gemini / CLI
+
+Звірка та узгодження основних аспектів звіту `report/body.tex` із файлом `evshi_izd.tex` як джерелом правди. Звіт `evshi_izd.tex` погоджено з викладачем іншої дисципліни: у ньому остаточно визначено методологію поточного етапу (ESE — експериментальна інженерія програмного забезпечення) та можливість подальшого розширення цього дослідження до DSR (проєктно-орієнтованого дослідження з розробкою адаптивного захисту пулу носіїв).
+
+Що взято для ланцюжка:
+Усунено розходження у формулюваннях об'єкта, предмета, RQ, гіпотези та завдань Теми B, виправлено DOI для `[Src-24]`, уточнено апаратно-програмну конфігурацію стенда (вимкнене SMT, Arch Linux, без контейнеризації, Maven, матриця 2^5 = 32 та ітерації TC-1–TC-5), а також узгоджено методологічний статус (ESE з перспективою розширення до DSR) у `report/body.tex`.
+
+Промпт:
+
+```
+ЗАДАЧА
+Проаналізуй @[report/body.tex] на основні аспекти роботи та дослідження.
+Знайди невідповідності із вмістом @[evshi_izd.tex] . Визнач основі розходження у двох файлах. Роби акцкцент на @[evshi_izd.tex] як джерело правди.
+
+РЕЗУЛЬТАТ
+Внеси зміни та прибери неточності на основі @[evshi_izd.tex] у звіті @[report/body.tex]
+```
+
+---
+
+> DATE: 2026-12-05
+> gemini-4-neon-medium
+> Gemini / CLI
+
+Написання підсумкового висновку проведеного дослідження у `report/conclusion.tex` простою та зрозумілою мовою без надмірної термінології.
+
+Що взято для ланцюжка:
+Сформовано фінальний розділ «Висновок» у `report/conclusion.tex` із підсумками аналізу проблеми, відбору прогалини GEC-3, результатів рецензування та матриці прийняття рішень на користь Теми B.
+
+Промпт:
+
+```
+На оснвоі проведеного дослідження напиши висновок у @[report/conclusion.tex] . Пиши простою мовою, уникай велкої термінології використовуючи прості пояснення термінам.
+```
