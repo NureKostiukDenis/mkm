@@ -331,3 +331,5 @@ TSWLatexianTemp*
 #*Notes.bib
 
 *.log
+*.xlsx
+evshi_*
