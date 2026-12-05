@@ -1,20 +1,20 @@
 ## Знайдені магістерські роботи
 
-| Файл                                         | Запит  | Репозиторій | Рік  | Нотатка |
-| -------------------------------------------- | ------ | ----------- | ---- | ------- |
-| [[2024_M_PI_Sviridova_VV.pdf]]               | ELq01  | ELAr        | 2024 |         |
-| [[2026_IMI_M_Oliyarnik_SYa.pdf]]             | ELq07  | ELAr        | 2026 |         |
-| [[2024_M_EOM_KSMm-22-2_Lukianov_O_O.pdf]]    | ELq12  | ELAr        | 2024 |         |
-| [[2024_M_EOM_SPm-22-6_Kyparenko_D_O.pdf]]    | ELq12  | ELAr        | 2024 |         |
-| [[2025_B_ShI_Melnichuk_AYe.pdf]]             | ELq12  | ELAr        | 2025 |         |
-| [[2024_M_PI_Promsky_MI.pdf]]                 | ELq13  | ELAr        | 2024 |         |
-| [[2025_M_INF_Oleynik_MV.pdf]]                | ELq14  | ELAr        | 2025 |         |
-| [[2025_M_EOM_SPm-23-2_Khoroshylov_V_R.pdf]]  | ELq14  | ELAr        | 2025 |         |
-| [[2024_M_EOM_SPm-22-4_Samoilov_I_A.pdf]]     | ELq18  | ELAr        | 2024 |         |
-| [[2025_M_EOM_KSMm-23-1_Sokolovskyi_S_O.pdf]] | ELq24  | ELAr        | 2025 |         |
-| [[Yevtushenko_Mahisterska_robota.pdf]]       | KMAq07 | eKMAIR      |      |         |
-| [[Zadorozhnyi_Mahisterska_robota.pdf]]       | KMAq07 | eKMAIR      |      |         |
-| [[Nikonorov_magistr.pdf]]                    | KPIq06 | KPI         |      |         |
+| Файл                                                           | Запит  | Репозиторій | Рік  | Нотатка |
+| -------------------------------------------------------------- | ------ | ----------- | ---- | ------- |
+| [[M1_NURE_2024_Sviridova_HighLoad_Data_Processing.pdf]]        | ELq01  | ELAr        | 2024 |         |
+| [[M2_NURE_2026_Oliyarnik_Serverless_Cloud_SelfHealing.pdf]]    | ELq07  | ELAr        | 2026 |         |
+| [[M3_NURE_2024_Lukianov_Network_Bottlenecks.pdf]]              | ELq12  | ELAr        | 2024 |         |
+| [[M4_NURE_2024_Kyparenko_Cloud_BigData_Processing.pdf]]        | ELq12  | ELAr        | 2024 |         |
+| [[M5_NURE_2025_Melnichuk_Scala_CUDA_DeepLearning.pdf]]         | ELq12  | ELAr        | 2025 |         |
+| [[M6_NURE_2024_Promsky_HighTraffic_Electronic_Queue.pdf]]      | ELq13  | ELAr        | 2024 |         |
+| [[M7_NURE_2025_Oleynik_HighLoad_Optimization.pdf]]             | ELq14  | ELAr        | 2025 |         |
+| [[M8_NURE_2025_Khoroshylov_gRPC_Interaction_Methods.pdf]]      | ELq14  | ELAr        | 2025 |         |
+| [[M9_NURE_2024_Samoilov_Cloud_Distributed_Simulation.pdf]]     | ELq18  | ELAr        | 2024 |         |
+| [[M10_NURE_2025_Sokolovskyi_Network_Load_Balancing.pdf]]       | ELq24  | ELAr        | 2025 |         |
+| [[M11_NaUKMA_2026_Yevtushenko_Crypto_Trading_SmartMoney.pdf]]  | KMAq07 | eKMAIR      | 2026 |         |
+| [[M12_NaUKMA_2026_Zadorozhnyi_CSharp_Async_Coroutines_Patterns.pdf]] | KMAq07 | eKMAIR | 2026 |         |
+| [[M13_KPI_2025_Nikonorov_Adaptive_MQTT_Gateway.pdf]]           | KPIq06 | KPI         | 2025 |         |
 
 ---
 
