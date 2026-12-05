@@ -1287,3 +1287,44 @@ Recommended revised topic wording
 14. Рекомендоване уточнене формулювання теми.
 15. 5 питань до наукового керівника.
 ```
+
+---
+
+> DATE: 2026-12-05
+> gemini-4-neon-medium
+> Gemini
+
+Промпт:
+
+```
+ROLE
+Виступай як науковий бібліограф з інженерії програмного забезпечення та машинного навчання, який добре знає arXiv.
+МОЯ ТЕМА
+
+-**UA:** Емпірична оцінка продуктивності та патерни ізоляції пулу носіїв віртуальних потоків JVM при нативній взаємодії через FFM і JNI (JDK 21–25).
+-**EN:** Empirical Performance Evaluation and Carrier-Pool Isolation Patterns for JVM Virtual Threads Across FFM and JNI Boundaries (JDK 21–25).
+      
+RESEARCH PROBLEM
+[ВСТАВТЕ]
+RESEARCH GAP
+[ВСТАВТЕ]
+KEYWORDS З ПЗ2
+[ВСТАВТЕ TOP-30 KEYWORDS]
+TASK
+Сформуй пошуковий словник для препринт-архівів (arXiv, Hugging Face Papers, OpenReview, TechRxiv).
+1.Для кожного з груп A–E (проблема, метод, артефакт, оцінювання, контекст) дай англійські терміни, синоніми з різних спільнот (software engineering, machine learning, security, HCI), скорочення.
+2.Запропонуй 3–6 категорій arXiv і поясни, чому кожна релевантна.
+3.Склади 10 запитів у синтаксисі arXiv з префіксами ti:, abs:, cat: і операторами AND, OR, ANDNOT.
+4.Склади 5 коротких запитів природною мовою для пошуку в Hugging Face Papers.
+5.Назви 3–5 термінів, які можуть дати багато шуму, і як їх обмежити.
+RULES
+Не вигадуй конкретні статті, авторів чи ідентифікатори arXiv.
+Якщо згадуєш можливу роботу, познач UNVERIFIED.
+OUTPUT
+A. Таблиця термінів
+B. Категорії arXiv
+C. 10 arXiv queries
+D. 5 HF queries
+E. Шумові терміни
+
+```
