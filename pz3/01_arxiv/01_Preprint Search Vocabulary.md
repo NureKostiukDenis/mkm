@@ -134,11 +134,11 @@ E. Шумові терміни
    ```
    - API: https://export.arxiv.org/api/query?search_query=(ti:%22adaptive%22+OR+abs:%22feedback+control%22+OR+abs:%22closed-loop%22)+AND+(abs:%22concurrency%22+OR+abs:%22thread+pool%22+OR+abs:%22overload+control%22)+AND+(abs:%22tail+latency%22+OR+abs:%22SLO%22+OR+abs:%22goodput%22)+AND+(cat:cs.DC+OR+cat:cs.PF+OR+cat:cs.SE)&max_results=100&sortBy=submittedDate&sortOrder=descending
 
-7. **Head-of-line blocking, noisy neighbor та oversubscription у спільних пулах:**
+7. **Head-of-line blocking, noisy neighbor, голодування та конкуренція ресурсів у планувальниках (широкий):**
    ```text
-   (abs:"head-of-line blocking" OR abs:"noisy neighbor" OR abs:"oversubscription" OR abs:"thread starvation") AND (abs:"thread pool" OR abs:"scheduler" OR abs:"runtime") AND (abs:"tail latency" OR abs:"context switch") AND (cat:cs.OS OR cat:cs.DC OR cat:cs.PF)
+   (abs:"head-of-line blocking" OR abs:"noisy neighbor" OR abs:"thread starvation" OR abs:"oversubscription" OR abs:"resource contention") AND (abs:"thread pool" OR abs:"scheduler" OR abs:"concurrency") AND (cat:cs.OS OR cat:cs.DC OR cat:cs.PF OR cat:cs.SE) ANDNOT (abs:"LLM" OR abs:"large language model" OR abs:"GPU")
    ```
-   - API: https://export.arxiv.org/api/query?search_query=(abs:%22head-of-line+blocking%22+OR+abs:%22noisy+neighbor%22+OR+abs:%22oversubscription%22+OR+abs:%22thread+starvation%22)+AND+(abs:%22thread+pool%22+OR+abs:%22scheduler%22+OR+abs:%22runtime%22)+AND+(abs:%22tail+latency%22+OR+abs:%22context+switch%22)+AND+(cat:cs.OS+OR+cat:cs.DC+OR+cat:cs.PF)&max_results=100&sortBy=submittedDate&sortOrder=descending
+   - API: https://export.arxiv.org/api/query?search_query=(abs:%22head-of-line+blocking%22+OR+abs:%22noisy+neighbor%22+OR+abs:%22thread+starvation%22+OR+abs:%22oversubscription%22+OR+abs:%22resource+contention%22)+AND+(abs:%22thread+pool%22+OR+abs:%22scheduler%22+OR+abs:%22concurrency%22)+AND+(cat:cs.OS+OR+cat:cs.DC+OR+cat:cs.PF+OR+cat:cs.SE)+ANDNOT+(abs:%22LLM%22+OR+abs:%22large+language+model%22+OR+abs:%22GPU%22)&max_results=100&sortBy=submittedDate&sortOrder=descending
 
 8. **Вплив пауз Garbage Collection (G1GC / ZGC) та методологія бенчмаркінгу JVM:**
    ```text
@@ -146,11 +146,11 @@ E. Шумові терміни
    ```
    - API: https://export.arxiv.org/api/query?search_query=(abs:%22garbage+collection%22+OR+abs:%22JMH%22+OR+abs:%22microbenchmark%22)+AND+(abs:%22JVM%22+OR+abs:%22Java%22)+AND+(abs:%22tail+latency%22+OR+abs:%22warmup%22+OR+abs:%22reproducibility%22+OR+abs:%22steady+state%22)+AND+(cat:cs.SE+OR+cat:cs.PF+OR+cat:cs.PL)&max_results=100&sortBy=submittedDate&sortOrder=descending
 
-9. **Межа FFI, зворотні виклики (upcalls) та ізоляція нативного коду:**
+9. **Межа FFI / JNI / Panama / CGO у керованих рантаймах (збалансований):**
    ```text
-   (ti:"FFI" OR abs:"foreign function" OR abs:"native interface" OR abs:"upcall") AND (abs:"overhead" OR abs:"isolation" OR abs:"blocking" OR abs:"sandbox") AND (cat:cs.PL OR cat:cs.OS OR cat:cs.CR) ANDNOT (abs:"astronomy" OR abs:"exoplanet" OR abs:"telescope")
+   (abs:"foreign function interface" OR abs:"foreign function" OR abs:"JNI" OR abs:"FFI" OR abs:"CGO" OR abs:"Panama") AND (abs:"Java" OR abs:"JVM" OR abs:"runtime" OR abs:"managed" OR abs:"isolation" OR abs:"overhead") AND (cat:cs.PL OR cat:cs.SE OR cat:cs.OS OR cat:cs.PF) ANDNOT (abs:"astronomy" OR abs:"exoplanet" OR abs:"telescope" OR abs:"blockchain" OR abs:"Android" OR abs:"malware")
    ```
-   - API: https://export.arxiv.org/api/query?search_query=(ti:%22FFI%22+OR+abs:%22foreign+function%22+OR+abs:%22native+interface%22+OR+abs:%22upcall%22)+AND+(abs:%22overhead%22+OR+abs:%22isolation%22+OR+abs:%22blocking%22+OR+abs:%22sandbox%22)+AND+(cat:cs.PL+OR+cat:cs.OS+OR+cat:cs.CR)+ANDNOT+(abs:%22astronomy%22+OR+abs:%22exoplanet%22+OR+abs:%22telescope%22)&max_results=100&sortBy=submittedDate&sortOrder=descending
+   - API: https://export.arxiv.org/api/query?search_query=(abs:%22foreign+function+interface%22+OR+abs:%22foreign+function%22+OR+abs:%22JNI%22+OR+abs:%22FFI%22+OR+abs:%22CGO%22+OR+abs:%22Panama%22)+AND+(abs:%22Java%22+OR+abs:%22JVM%22+OR+abs:%22runtime%22+OR+abs:%22managed%22+OR+abs:%22isolation%22+OR+abs:%22overhead%22)+AND+(cat:cs.PL+OR+cat:cs.SE+OR+cat:cs.OS+OR+cat:cs.PF)+ANDNOT+(abs:%22astronomy%22+OR+abs:%22exoplanet%22+OR+abs:%22telescope%22+OR+abs:%22blockchain%22+OR+abs:%22Android%22+OR+abs:%22malware%22)&max_results=100&sortBy=submittedDate&sortOrder=descending
 
 10. **Споживання пам'яті (memory footprint / off-heap / RSS) у керованих рантаймах та пулах потоків (широкий):**
     ```text
