@@ -14,7 +14,9 @@ _(EN: Empirical Performance Evaluation and Carrier-Pool Isolation Patterns for V
 
 ## Проблема:
 
-При переведенні високонавантажених сервісів на віртуальні потоки та заміні традиційного JNI на Panama FFM API виникає проблема неконтрольованого закріплення потоків-носіїв (carrier pinning). Нативні виклики та зворотні виклики (callbacks) блокують спільні потоки процесора, що призводить до деградації сусідніх операцій вводу-виводу (сокетних і файлових), які виконуються на тому ж пулі носіїв. При цьому відсутні систематичні емпіричні дані щодо меж стійкості такої системи та ефективності прикладних патернів ізоляції ресурсів.
+У високонавантажених JVM-системах із віртуальними потоками (Project Loom) навіть після переходу з JDK 21 на JDK 25 (JEP 491) та заміни традиційного JNI на Panama FFM API зберігається проблема закріплення потоків-носіїв (*carrier pinning*) на межі **JVM ↔ Native**. Блокуючі системні виклики в C/C++ (очікування I/O або mutex), тривалі CPU-bound нативні функції та зворотні виклики (*upcall callbacks*, JVM → C → Java) утримують спільні потоки-носії `ForkJoinPool`, а окремі операції файлового I/O виступають додатковим фактором ризику. Щойно кількість таких одночасних викликів перевищує розмір пулу носіїв, виникає його голодування та каскадне зростання хвостових затримок ($P_{95}$, $P_{99}$) сусідніх сокетних операцій, яке маскується середніми метриками й може підсилюватися паузами GC.
+
+Водночас прикладні механізми захисту пулу носіїв породжують кількісно недосліджені компроміси: розширення пулу носіїв (`parallelism`/`maxPoolSize`) збільшує витрати резидентної пам'яті (**RSS** через нативні стеки потоків ОС і off-heap буфери) та частоту перемикань контексту, тоді як семафорний **Bulkhead + backpressure** і виділений пул платформних потоків потребують точного обмеження конкурентності, щоб уникати переповнення черг. Наразі відсутні відтворювані емпіричні дані щодо критичної межі стійкості планувальника на `JDK 21` проти `JDK 25` та порівняльної ефективності патернів ізоляції за хвостовими затримками ($P_{99}$), подіями `JFR (jdk.VirtualThreadPinned)`, впливом GC і витратами пам'яті (**Heap** та **RSS/NMT**).
 
 ## Research gap (з ПЗ1, уточнений у ПЗ2):
 
@@ -27,16 +29,16 @@ _(EN: Empirical Performance Evaluation and Carrier-Pool Isolation Patterns for V
 
 ## Основні терміни англійською (2–4 фрази):
 
-1. `JVM thread pool backpressure`
-2. `Java native interface (JNI) thread pool blocking`
-3. `Foreign Function and Memory API (FFM) concurrency`
-4. `Virtual threads pinning native calls`
-5. `Reactive streams backpressure off-heap memory`
-6. `Bounded queue adaptive throttling JVM`
-7. `LMAX Disruptor vs BlockingQueue tail latency`
-8. `Garbage collection pause impact on backpressure`
-9. `Thread-per-task vs reactive non-blocking JVM`
-10. `CPU-bound vs I/O-bound thread pool isolation`
+1. `backpressure tail latency control`
+2. `overload control concurrency limiting`
+3. `admission control percentile latency`
+4. `thread pool isolation tail latency`
+5. `head-of-line blocking scheduler isolation`
+6. `adaptive concurrency control microservices`
+7. `bounded queue bufferbloat latency`
+8. `load shedding overload protection`
+9. `user-level threads blocking scheduler`
+10. `garbage collection tail latency JVM`
 
 ## Синоніми з різних спільнот (SE / ML / Security / HCI):
 

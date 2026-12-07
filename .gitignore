@@ -333,3 +333,4 @@ TSWLatexianTemp*
 *.log
 *.xlsx
 evshi_*
+*.atom
