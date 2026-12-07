@@ -817,7 +817,7 @@ TASK
 > gemini-4-neon-medium
 > Gemini / CLI
 
-Розробка розширеного переліку пошукових запитів у синтаксисі Solr (32 запити українською та англійською мовами) у [[head|pz2/01_student_works/head.md]] на основі [[Terminology|pz2/0_perplexity_llm/Terminology.md]] та `pz2/Search profile.md`.
+Розробка розширеного переліку пошукових запитів у синтаксисі Solr (32 запити українською та англійською мовами) у [[mkm/pz2/01_student_works/head|pz2/01_student_works/head.md]] на основі [[Terminology|pz2/0_perplexity_llm/Terminology.md]] та `pz2/Search profile.md`.
 
 Що взято для ланцюжка:
 

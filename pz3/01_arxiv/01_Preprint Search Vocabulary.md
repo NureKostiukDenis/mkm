@@ -162,11 +162,21 @@ E. Шумові терміни
 
 ## D. 5 коротких запитів природною мовою для Hugging Face Papers
 
-1. `adaptive backpressure and concurrency limiting for tail latency control`
-2. `thread pool starvation and head-of-line blocking under mixed workloads`
-3. `closed-loop admission control and load shedding for latency SLOs`
-4. `foreign function interface overhead and native call isolation in managed runtimes`
-5. `reproducible benchmarking methodology for tail latency and memory footprint`
+1. `tail latency admission control SLO`
+   - Web: https://huggingface.co/papers?q=tail+latency+admission+control+SLO
+   - API: https://huggingface.co/api/papers/search?q=tail+latency+admission+control+SLO
+2. `overload control load shedding latency`
+   - Web: https://huggingface.co/papers?q=overload+control+load+shedding+latency
+   - API: https://huggingface.co/api/papers/search?q=overload+control+load+shedding+latency
+3. `backpressure queue scheduling throughput`
+   - Web: https://huggingface.co/papers?q=backpressure+queue+scheduling+throughput
+   - API: https://huggingface.co/api/papers/search?q=backpressure+queue+scheduling+throughput
+4. `head-of-line blocking concurrency scheduling`
+   - Web: https://huggingface.co/papers?q=head-of-line+blocking+concurrency+scheduling
+   - API: https://huggingface.co/api/papers/search?q=head-of-line+blocking+concurrency+scheduling
+5. `thread pool starvation bulkhead concurrency isolation`
+   - Web: https://huggingface.co/papers?q=thread+pool+starvation+bulkhead+concurrency+isolation
+   - API: https://huggingface.co/api/papers/search?q=thread+pool+starvation+bulkhead+concurrency+isolation
 
 ---
 
