@@ -11,6 +11,8 @@ Date: 2026-11-08
 > DATE: 2026-11-08
 > Auto-Thinking
 > ChatGPT
+> [MB]
+
 
 Визначення тем дослідження у [[mkm/pz1/01_interest/GPT/NP-2|GPT NP-2]]: фокус на Java/Kotlin, багатопоточності, оптимізації та статичному аналізі коду за заданих ресурсних обмежень.
 
@@ -64,6 +66,8 @@ Map the current research landscape around my interests.
 > DATE: 2026-11-08
 > gemini-4-argon-high
 > Gemini
+> [MB]
+
 
 Визначення тем дослідження у [[mkm/pz1/01_interest/Gemini/NP-2|Gemini NP-2]] за тим самим запитом у Gemini.
 
@@ -117,6 +121,7 @@ Map the current research landscape around my interests.
 > DATE: 2026-11-10
 > antigravity-3.8-flash-high
 > Gemini / CLI
+> [MB]
 
 Порівняння результатів [[GPT NP-2]] та [[Gemini NP-2]] у [[SN-1]] і виділення 8 спільних проблем.
 
@@ -167,6 +172,7 @@ Do not expose private chain-of-thought.
 > DATE: 10.11.2026
 > antigravity-3.8-flash-high
 > CLI
+> [ABT]
 
 Створення промптів для критичного аналізу кожної з 8 проблем із [[SN-1]].
 
@@ -189,6 +195,7 @@ The same structure as in examples. Mark every file with identifiers as in exampl
 > DATE: 2026-11-10
 > antigravity-3.8-flash-high
 > Gemini / CLI
+> [MB+]
 
 Критичний розбір проблеми 4 у [[SK-4]]: пошук слабких місць та переформулювання теми.
 
@@ -231,6 +238,7 @@ Mark memory-based suggestions UNVERIFIED.
 > DATE: 2026-11-10
 > Auto
 > Perplexity
+> [MB]
 
 Пошук наукових робіт 2024–2026 років у [[PX-2]] за сформульованою темою блокування віртуальних потоків.
 
@@ -301,6 +309,7 @@ Do not invent citations.
 > DATE: 2026-11-10
 > Auto
 > Perplexity
+> [MB]
 
 Пошук суперечностей у літературі щодо віртуальних потоків та перевірка виявлених прогалин у [[CT-3]].
 
@@ -348,6 +357,7 @@ Finish:
 > DATE: 2026-11-11
 > Auto
 > Perplexity
+> [MB+]
 
 Аналіз обмежень у знайдених публікаціях (Pandita 2024, ECMS 2025 та ін.) у [[GP-3]].
 
@@ -382,6 +392,7 @@ Source | Limitation | Future work | Gap type | Explicit/Infered | Evidence stren
 > DATE: 2026-11-11
 > Auto
 > Perplexity
+> [MB+]
 
 Пошук робіт 2025–2026 років (ACM TACO, SAC, ASPLOS, OOPSLA) у [[SGP-3]], щоб перевірити, чи закрита ця проблема.
 
@@ -415,6 +426,7 @@ Final assessment:
 > DATE: 2026-11-11
 > gemini-3.8-flash-high
 > Gemini / CLI
+> [ABT]
 
 Виділення та перевірка джерел із ланцюжка [[SGP-3]] для створення карток джерел у 04_sources/. Аналогічні дії виконано для [[GP-1]] та [[GP-2]].
 
@@ -445,6 +457,7 @@ Src-[1...N]
 > DATE: 2026-11-11
 > gemini-3.8-flash-high
 > Gemini / CLI
+> [ABT]
 
 Заповнення картки прогалини в дослідженні [[GEC-3]] на основі [[GP-3]] та [[SGP-3]].
 
@@ -504,6 +517,7 @@ Title:
 > DATE: 2026-11-11
 > gemini-4-argon-high
 > Gemini
+> [MB]
 
 Генерація трьох варіантів магістерської теми у [[TE-1]]: теоретичного (A), прикладного (B) та міждисциплінарного (C) з урахуванням обмежень на час і комп'ютер.
 
@@ -576,6 +590,7 @@ For each provide:
 > DATE: 2026-11-11
 > gemini-3.8-flash-high
 > Gemini / CLI
+> [MB]
 
 Оформлення трьох тем за шаблоном на 30 пунктів в окремі файли: [[T-1]] (теоретична), [[T-2]] (інженерна) та [[T-3]] (міждисциплінарна).
 
@@ -632,6 +647,7 @@ For each provide:
 > DATE: 2026-12-05
 > gemini-4-neon-medium
 > Gemini / CLI
+> [ABT]
 
 Перенесення результатів зовнішнього рецензування (peer review) із CSV-файлів у `07_peer_review/` до відповідних підрозділів звіту `report/body.tex`.
 
@@ -662,6 +678,7 @@ For each provide:
 > DATE: 2026-12-05
 > gemini-4-neon-medium
 > Gemini / CLI
+> [ABT]
 
 Звірка та узгодження основних аспектів звіту `report/body.tex` із файлом `evshi_izd.tex` як джерелом правди. Звіт `evshi_izd.tex` погоджено з викладачем іншої дисципліни: у ньому остаточно визначено методологію поточного етапу (ESE — експериментальна інженерія програмного забезпечення) та можливість подальшого розширення цього дослідження до DSR (проєктно-орієнтованого дослідження з розробкою адаптивного захисту пулу носіїв).
 
@@ -685,6 +702,7 @@ For each provide:
 > DATE: 2026-12-05
 > gemini-4-neon-medium
 > Gemini / CLI
+> [ABT]
 
 Написання підсумкового висновку проведеного дослідження у `report/conclusion.tex` простою та зрозумілою мовою без надмірної термінології.
 
@@ -703,6 +721,7 @@ For each provide:
 > DATE: 2026-12-05
 > gemini-4-neon-medium
 > Gemini / CLI
+> [ABT]
 
 Заповнення пошукового профілю `pz2/Search profile.md` (тема, об'єкт, предмет, дослідницький геп та термінологія з акцентом на backpressure) на основі погодженого звіту `pz1/evshi_izd.tex` і карток прогалин [[GP-3]] та [[SGP-3]].
 
@@ -732,6 +751,7 @@ For each provide:
 > DATE: 2026-12-05
 > gemini-4-neon-medium
 > Gemini / CLI
+> [ABT]
 
 Уточнення та атомізація розділу термінології у `pz2/Search profile.md`: вилучення сторонніх інструментів і прив'язка виключно до об'єкта дослідження з обмеженням до 5 термінів у базових групах.
 
@@ -755,6 +775,7 @@ For each provide:
 > DATE: 2026-12-05
 > Auto
 > Perplexity
+> [MB]
 
 Побудова розширеного пошукового словника (6 груп термінів, 20 пошукових фраз і 10 запитів для DSpace) для пошуку споріднених магістерських робіт в українських університетських репозитаріях у [[Terminology|pz2/0_perplexity_llm/Terminology.md]].
 
@@ -816,6 +837,7 @@ TASK
 > DATE: 2026-12-05
 > gemini-4-neon-medium
 > Gemini / CLI
+> [ABT]
 
 Розробка розширеного переліку пошукових запитів у синтаксисі Solr (32 запити українською та англійською мовами) у [[mkm/pz2/01_student_works/head|pz2/01_student_works/head.md]] на основі [[Terminology|pz2/0_perplexity_llm/Terminology.md]] та `pz2/Search profile.md`.
 
@@ -845,6 +867,7 @@ TASK
 > DATE: 2026-12-05
 > gemini-4-neon-medium
 > Gemini / CLI
+> [ABT]
 
 Оцінка релевантності 13 знайдених студентських робіт (`M1`–`M13`) у `pz2/01_student_works/` відносно об'єкта, предмета та Research Gap дослідження у `pz2/report.md`.
 
@@ -894,6 +917,7 @@ TASK
 > DATE: 2026-12-05
 > Auto
 > Notebook LLM
+> [MB]
 
 Зведена таблиця по 10 магістерських роботах корпусу (`M1`, `M2`, `M4`, `M6`, `M7`, `M8`, `M9`, `M11`, `M12`, `M13`) за метаданими, стеком, експериментами та результатами у [[01_Analysis|pz2/02_notebok_llm/01_Analysis.md]].
 
@@ -925,6 +949,7 @@ RULES:
 > DATE: 2026-12-05
 > Auto
 > Notebook LLM
+> [MB]
 
 Нормалізація та групування проблем 10 магістерських робіт у 10 кластерів із таблицею частотності й виділенням недосліджених зон у [[02_Problem Map|pz2/02_notebok_llm/02_Problem Map.md]].
 
@@ -968,6 +993,7 @@ OUTPUT: Problem Map Frequency Table Already well-covered Potentially underexplor
 > DATE: 2026-12-05
 > Auto
 > Notebook LLM
+> [MB]
 
 Пошук явних і виведених суперечностей, архітектурних компромісів та розривів в оцінюванні по 10 роботах — [[03_Contradiction Map|pz2/02_notebok_llm/03_Contradiction Map.md]].
 
@@ -1009,6 +1035,7 @@ INFERRED CONTRADICTION
 > DATE: 2026-12-05
 > Auto
 > Notebook LLM
+> [MB]
 
 Витяг і нормалізація термінів корпусу за 7 категоріями (A–G), формування рейтингу Top-30 та пошукових запитів у [[04_Keyword Taxonomy|pz2/02_notebok_llm/04_Keyword Taxonomy.md]].
 
@@ -1050,6 +1077,7 @@ G. Data/benchmark keywords
 > DATE: 2026-12-05
 > Auto
 > Notebook LLM
+> [MB]
 
 Розбір методів дослідження, збору даних, аналізу, реалізації та оцінювання для кожної з 10 робіт і групування їх у 8 методологічних напрямів у [[05_Research Methods Map|pz2/02_notebok_llm/05_Research Methods Map.md]].
 
@@ -1085,6 +1113,7 @@ G. Data/benchmark keywords
 > DATE: 2026-12-05
 > Auto
 > Notebook LLM
+> [MB]
 
 Повторний запуск запиту на класифікацію методів по 10 роботах із підтвердженням 8 методологічних груп та технологічного профілю корпусу у [[06_Technology Landscape|pz2/02_notebok_llm/06_Technology Landscape.md]].
 
@@ -1120,6 +1149,7 @@ G. Data/benchmark keywords
 > DATE: 2026-12-05
 > Auto
 > Notebook LLM
+> [MB]
 
 Детальна реконструкція експериментів усіх 10 робіт, класифікація на 7 типів, аналіз слабких дизайнів і 6 принципів посилення нашого експерименту у [[07_Experiment Reconstruction|pz2/02_notebok_llm/07_Experiment Reconstruction.md]].
 
@@ -1163,6 +1193,7 @@ Threats / limitations
 > DATE: 2026-12-05
 > Auto
 > Notebook LLM
+> [MB]
 
 Аналіз повторюваних тем, прототипів, стеків і локальної новизни по 10 роботах із формуванням `ALREADY DONE LIST` та `DUPLICATION RISK LIST` у [[08_Saturation Analysis|pz2/02_notebok_llm/08_Saturation Analysis.md]].
 
@@ -1195,6 +1226,7 @@ DUPLICATION RISK LIST
 > DATE: 2026-12-05
 > Auto
 > Notebook LLM
+> [MB]
 
 Пряме зіставлення нашої теми, проблеми, Research Gap і гіпотези з оновленим корпусом із 10 магістерських робіт у [[Syntethis|pz2/03_syntehis/Syntethis.md]].
 
@@ -1253,6 +1285,7 @@ Recommended revised topic wording
 > DATE: 2026-12-05
 > Auto
 > Notebook LLM
+> [MB]
 
 Підсумковий звіт із 15 пунктів по оновленому корпусу з 10 магістерських робіт, який зводить результати в план дій для дипломної роботи — [[Final|pz2/03_syntehis/Final.md]].
 
@@ -1293,6 +1326,7 @@ Recommended revised topic wording
 > DATE: 2026-12-05
 > gemini-4-neon-medium
 > Gemini
+> [MB]
 
 Побудова пошукового словника для препринт-архівів (arXiv, Hugging Face Papers, OpenReview, TechRxiv) у `pz3/01_arxiv/01_Preprint Search Vocabulary.md`.
 
@@ -1379,6 +1413,7 @@ E. Шумові терміни
 > DATE: 2026-12-07
 > gemini-4-neon-medium
 > Gemini / CLI
+> [АВТ]
 
 Фільтрація та аналіз результатів запиту `hf-1.json` (Hugging Face Papers) у `pz3/01_arxiv/02_journal.md`.
 
@@ -1408,6 +1443,7 @@ E. Шумові терміни
 > DATE: 2026-12-08
 > gemini-4-neon-medium
 > Gemini / CLI
+> [АВТ]
 
 Фільтрація та аналіз результатів запиту `hf-2.json` (Hugging Face Papers) у `pz3/01_arxiv/02_journal.md`.
 
@@ -1437,6 +1473,7 @@ E. Шумові терміни
 > DATE: 2026-12-08
 > gemini-4-neon-medium
 > Gemini / CLI
+> [АВТ]
 
 Фільтрація та аналіз результатів запиту `hf-3.json` (Hugging Face Papers) у `pz3/01_arxiv/02_journal.md`.
 
@@ -1466,6 +1503,7 @@ E. Шумові терміни
 > DATE: 2026-12-08
 > gemini-4-neon-medium
 > Gemini / CLI
+> [АВТ]
 
 Фільтрація та аналіз результатів запиту `hf-4.json` (Hugging Face Papers) у `pz3/01_arxiv/02_journal.md`.
 
@@ -1495,6 +1533,7 @@ E. Шумові терміни
 > DATE: 2026-12-08
 > gemini-4-neon-medium
 > Gemini / CLI
+> [АВТ]
 
 Фільтрація та аналіз результатів запиту `hf-5.json` (Hugging Face Papers) у `pz3/01_arxiv/02_journal.md`.
 
@@ -1524,6 +1563,7 @@ E. Шумові терміни
 > DATE: 2026-12-08
 > gemini-4-neon-medium
 > Gemini / CLI
+> [АВТ]
 
 Фільтрація та аналіз результатів 5 пошукових запитів Zenodo (`pz3/01_arxiv/results/zenodo/head.md`) у `pz3/01_arxiv/02_journal.md`.
 
@@ -1554,6 +1594,7 @@ E. Шумові терміни
 > DATE: 2026-12-08
 > gemini-4-neon-medium
 > Gemini / CLI
+> [АВТ]
 
 Автоматизований скринінг усіх 36 кандидатів (`P01`–`P36`) через arXiv API та Zenodo API з оцінкою релевантності (1–5) і кодами виключення (`E1`–`E6`) у `pz3/01_arxiv/02_journal.md`.
 
@@ -1583,6 +1624,7 @@ Include YES/NO | Причина (код критерію). Напиши окре
 > DATE: 2026-12-08
 > gemini-4-neon-medium
 > Gemini / CLI
+> [АВТ]
 
 Оцінка довіри до 19 включених джерел (`Include = YES`) за опублікованими версіями, цитуваннями, відкритими обговореннями та відповідністю дизайну оцінювання у `pz3/01_arxiv/03_confidence.md`.
 
@@ -1607,6 +1649,7 @@ Include YES/NO | Причина (код критерію). Напиши окре
 > DATE: 2026-12-08
 > gemini-4-neon-medium
 > Gemini / CLI
+> [АВТ]
 
 Промпт: 
 
@@ -1619,9 +1662,6 @@ Include YES/NO | Причина (код критерію). Напиши окре
 РЕЗУЛЬТАТ
 Прейменовані файли за тегом в  @pz3/03_works/
 ```
-
----
-
 
 ---
 
@@ -1653,4 +1693,386 @@ Include YES/NO | Причина (код критерію). Напиши окре
 
 РЕЗУЛЬТАТ
 Запиши невідповідності до @[Research Log.md] у вигляді таблиці. пиши коротко із посиланями за допомогою тегів
+```
+
+---
+
+> DATE: 2026-12-09
+> gemini-4-neon-medium
+> Gemini / CLI
+> [АВТ]
+
+Формування початкового профілю та специфікації систематичного огляду у `pz4/00_init/Profile.md` на основі результатів ПЗ1–ПЗ3 без змішування корпусів.
+
+Що взято для ланцюжка:
+
+Заповнено шаблон `PICOC` та сформульовано `RQ-L1`–`RQ-L4` із простежуваністю тегів джерел; очищену версію специфікації передано в [[01_Review Specification Critic]].
+
+Промпт:
+
+```
+ЗАДАЧА
+На основі данних:
+- @pz1/06_topics/TE-1.md
+- @pz2/03_syntehis/Final.md , @pz2/03_syntehis/Syntethis.md
+- @pz3/04_notebook_llm/09_Final PZ3 Synthesis.md
+
+Не змішуй корпуси данних. Обов'язково став теги в дужках після згадування звідки інформація взята. Загальний вигляд тегу: PZ-<номер пз (pz<N>)>-<номер категорії із назви>-<назва файлу> приклад: "PZ-3-04-09_Final PZ3 Synthesis" для @pz3/04_notebook_llm/09_Final PZ3 Synthesis.md, "PZ-1-06-TE-1" для @pz1/06_topics/TE-1.md .
+
+Копіюй інформацію без зміни сенсу та виведених данних. Де необхідно вивести (infer) висновок залишай помітку `[INFER: <тег із шаблону>, ...]`.
+
+РЕЗУЛЬТАТ
+Розписаний шаблон у файлі @pz4/00_init/Profile.md . Користуйся підказкою в цьоу файлі для розписання за метокою PICOC.
+```
+
+---
+
+> DATE: 2026-12-09
+> gemini-4-neon-high
+> Gemini
+> Additional: cross-memory: off
+> [MB]
+
+Критичний аудит специфікації систематичного огляду (`PICOC`, `RQ-L1`–`RQ-L4`, критерії `I1`–`I4` / `E1`–`E7`) у [[01_Review Specification Critic]].
+
+Що взято для ланцюжка:
+
+Уточнено межі кожного `RQ-L`, відокремлено критерії відбору від пошукових термінів і затверджено фінальний протокол скринінгу (`I1`–`I4`, `E1`–`E7`) для [[02_Multi-System Query Builder]].
+
+Промпт:
+
+```
+ROLE
+Виступай як скептичний рецензент систематичних оглядів у програмній інженерії (знаєш настанови Kitchenham & Charters, Wohlin, SEGRESS).
+
+INPUT
+[Вставлено специфікацію огляду з pz4/00_init/00_Профіль і специфікація огляду (без тегів).md]
+
+TASK
+1.Перевір, чи кожне RQ-L відповідає на одне проєктне рішення.
+2.Знайди RQ-L, що перекриваються або надто широкі.
+3.Перевір PICOC: які елементи краще використати як критерії, а не як пошукові терміни.
+4.Знайди критерії відбору, які неможливо однозначно застосувати.
+5.Запропонуй покращене формулювання.
+
+RULES
+Не вигадуй джерел. Не пропонуй тему замість моєї.
+
+OUTPUT
+Таблиця «Елемент | Проблема | Пропозиція» + оновлена специфікація.
+```
+
+---
+
+> DATE: 2026-12-09
+> gemini-4-neon-high
+> Gemini
+> Additional: cross-memory: off
+> [MB+]
+
+Побудова пошукових запитів для всіх 4 питань огляду (`RQ-L1`–`RQ-L4`) під різні академічні системи у [[02_Multi-System Query Builder]].
+
+Що взято для ланцюжка:
+
+Сформовано матрицю запитів для Scopus, Google Scholar, Semantic Scholar / Asta, Elicit, Consensus і Google Scholar Labs та позначено шумні терміни для подальшого збору корпусу в `pz4/library/head.md`.
+
+Промпт:
+
+```
+ROLE
+Виступай як науковий бібліограф з інженерії програмного забезпечення.
+
+INPUT
+Специфікація огляду:
+[Вставлено оновлену специфікацію з [[01_Review Specification Critic]]]
+
+TASK
+Для кожного RQ-L склади:
+1.1 булевий рядок для Scopus (TITLE-ABS-KEY) — для тих, хто має доступ;
+2.2 короткі запити для Google Scholar (з лапками, без складної вкладеності);
+3.2 запити природною мовою для Semantic Scholar / Asta Paper Finder (з умовами: тип дослідження, роки, контекст);
+4.1 питання для Elicit + 6 стовпців для таблиці вилучення;
+5.2 твердження «так/ні» для Consensus;
+6.1 питання для Google Scholar Labs.
+
+RULES
+Не вигадуй статті, авторів, DOI.
+Позначай терміни, що можуть дати багато шуму.
+
+OUTPUT
+Таблиця «RQ-L | Система | Запит».
+```
+
+---
+
+> DATE: 2026-12-09
+> Fast
+> Consensus
+> [АВТ]
+
+Перевірка двох тверджень «так/ні» (накладні витрати FFM vs JNI та ефективність семафорного `backpressure` з обмеженою конкурентністю) у [[03_consensus]] за фільтром `2022–2026, Open access`.
+
+Що взято для ланцюжка:
+
+Отримано емпіричні докази для обох гіпотез і після перевірки джерел через OpenAlex додано найрелевантніші роботи (`P52`–`P54`) до `pz4/library/relevant_head.md`.
+
+Промпт:
+
+```
+# Запит 1 (From 2022 to 2026, Open access)
+The Java Foreign Function and Memory (FFM) API incurs lower call overhead than JNI for high-frequency native invocations.
+
+# Запит 2 (From 2022 to 2026, Open access)
+Semaphore-based backpressure with bounded concurrency prevents memory exhaustion and tail latency spikes under server overload.
+```
+
+---
+
+> DATE: 2026-12-09
+> Auto
+> ChatGPT
+> Additional: mcp: Consensus
+> [MB]
+
+Пошук рецензованих джерел 2023–2026 років для `RQ-L1` через MCP-конектор Consensus у [[04_consensus_chatgpt-RQ-1L]].
+
+Що взято для ланцюжка:
+
+Підтверджено відсутність єдиної роботи, що покриває повний ланцюжок `JNI/FFM/upcalls → carrier pinning → P95/P99 I/O`, і вилучено суміжні рецензовані праці (`P66`–`P72`) для скринінгу.
+
+Промпт:
+
+```
+ROLE: You are a research librarian in software engineering.
+
+SOURCE: Use ONLY the connected [Consensus / Scholar Gateway / scite] tool.
+If the tool returns nothing relevant, answer "not found". Do not use your own memory to add papers.
+
+TASK: 
+Find peer-reviewed studies for this review question:
+How do native code calls (JNI, FFM/FFI, upcalls) and carrier-thread pinning cause thread-pool exhaustion and increase tail latency (P95/P99) of concurrent I/O operations in JVM virtual threads or M:N runtimes?
+
+Period: 2023–2026. 
+
+Context: High-concurrency server-side JVM systems (JDK 21–25, Linux) executing mixed socket/file I/O and native C/C++ invocations (JNI, Panama FFM API, upcall callbacks) on virtual threads (Project Loom), subject to carrier-thread pinning and tail-latency (P₉₅, P₉₉) degradation. The scope is restricted to in-process carrier-pool isolation and reproducible JVM benchmarking under fixed memory budgets (Heap, RSS/NMT) and controlled GC, excluding external message brokers and cluster/LLM orchestration.
+
+Keywords: virtual threads, carrier-thread pinning, JNI, Foreign Function and Memory (FFM) API, upcalls, tail latency (P95/P99).
+
+Run at least 3 different tool queries (synonyms, narrower and broader formulations) and merge results without duplicates.
+
+OUTPUT: a table — title | authors | year | venue | DOI or arXiv ID | study type | one-sentence relevance to the question.
+
+RULES:
+- Every row must come from the tool output.
+- Quote, do not paraphrase, any finding you report (max 25 words).
+- Mark preprints explicitly.
+- At the end, list which queries you sent to the tool.
+```
+
+---
+
+> DATE: 2026-12-09
+> Auto-Thinking
+> ChatGPT
+> Additional: mcp: Wiley Scholar Gateway
+> [MB]
+
+Пошук рецензованих джерел 2020–2026 років для `RQ-L2` через MCP-конектор Wiley Scholar Gateway у [[04_consensus_chatgpt-RQ-2L]].
+
+Що взято для ланцюжка:
+
+Отримано часткові докази (13 унікальних статей, 1 релевантне емпіричне дослідження щодо ізоляції виділеного пулу воркерів `P73`), без повного порівняння патернів у JVM.
+
+Промпт:
+
+```
+ROLE: You are a research librarian in software engineering.
+
+SOURCE: Use ONLY the connected Scholar Gateway tool.
+If the tool returns nothing relevant, answer "not found". Do not use your own memory to add papers.
+
+TASK:
+Find peer-reviewed empirical or systems studies answering this review question (RQ-L2):
+What in-process thread-pool isolation and backpressure patterns (semaphore bulkhead, dedicated worker pools, carrier-pool scaling, admission control) protect critical-path P95/P99 tail latency in high-load server or JVM applications, and what trade-offs do they exhibit with throughput and memory (Heap/RSS)?
+
+Period: 2020–2026.
+
+Context: High-concurrency server applications and JVM/Linux runtimes under mixed I/O and blocking workloads, focusing on in-process thread-pool isolation, bounded concurrency, backpressure, and tail-latency vs. memory trade-offs (excluding LLM/GPU serving and external message brokers).
+
+Keywords: thread-pool isolation, bulkhead, backpressure, admission control, dedicated worker pools, tail latency, memory overhead.
+
+Run at least 3 different tool queries (synonyms, narrower and broader formulations) and merge results without duplicates.
+OUTPUT: a table — title | authors | year | venue | DOI or arXiv ID | study type | one-sentence relevance to the question.
+RULES:
+- Every row must come from the tool output.
+- Quote, do not paraphrase, any finding you report (max 25 words).
+- Mark preprints explicitly.
+- At the end, list which queries you sent to the tool.
+```
+
+---
+
+> DATE: 2026-12-09
+> Auto-Thinking
+> ChatGPT
+> Additional: mcp: Wiley Scholar Gateway
+> [MB]
+
+Пошук рецензованих джерел 2020–2026 років для `RQ-L3` через MCP-конектор Wiley Scholar Gateway у [[04_consensus_chatgpt-RQ-3L]].
+
+Що взято для ланцюжка:
+
+За трьома запитами релевантних рецензованих досліджень не знайдено (`not found`), що зафіксовано як підтвердження вузькості літератури щодо стабільного адаптивного керування пулами потоків.
+
+Промпт:
+
+```
+ROLE: You are a research librarian in software engineering.
+
+SOURCE: Use ONLY the connected Scholar Gateway tool.
+If the tool returns nothing relevant, answer "not found". Do not use your own memory to add papers.
+
+TASK: Find peer-reviewed studies for this review question: 
+
+Which formal models and adaptive concurrency-control algorithms (queueing models, feedback controllers, dynamic thread-pool sizing, stability guardrails) prevent oscillations and preserve low P95/P99 tail latency in server thread pools under non-stationary workloads without high runtime overhead?
+
+Period: 2020–2026. 
+
+Context: High-concurrency server applications and JVM/Linux runtimes under bursty, non-stationary workloads, focusing on dynamic thread-pool sizing, adaptive concurrency control, queueing/feedback models, and stability without oscillations (excluding LLM/GPU serving, cluster autoscaling, and external message brokers).
+
+Keywords: adaptive concurrency control, dynamic thread-pool sizing, queueing models, feedback control, stability, tail latency
+
+Run at least 3 different tool queries (synonyms, narrower and broader formulations) and merge results without duplicates.
+
+OUTPUT: a table — title | authors | year | venue | DOI or arXiv ID | study type | one-sentence relevance to the question.
+
+RULES:
+- Every row must come from the tool output.
+- Quote, do not paraphrase, any finding you report (max 25 words).
+- Mark preprints explicitly.
+- At the end, list which queries you sent to the tool.
+```
+
+---
+
+> DATE: 2026-12-09
+> Auto-Thinking
+> ChatGPT
+> Additional: mcp: Wiley Scholar Gateway
+> [MB]
+
+
+Пошук рецензованих джерел 2023–2026 років для `RQ-L4` через MCP-конектор Wiley Scholar Gateway у [[04_consensus_chatgpt-RQ-4L]].
+
+Що взято для ланцюжка:
+
+Знайдено 3 суміжні методологічні роботи (`P74`–`P76`), які закривають окремі аспекти ізольованого бенчмаркінгу та спостережуваності, але не весь цільовий стек JVM Virtual Threads + FFM/JNI.
+
+Промпт:
+
+```
+ROLE: You are a research librarian in software engineering.
+
+SOURCE: Use ONLY the connected [Consensus / Scholar Gateway / scite] tool.
+If the tool returns nothing relevant, answer "not found". Do not use your own memory to add papers.
+
+TASK: Find peer-reviewed studies for this review question: 
+
+Which environment isolation techniques, low-level JVM/OS observability tools, and statistical procedures minimize measurement noise and ensure reproducible performance evaluation of concurrent JVM systems?
+
+Period: 2023–2026. 
+
+Context: High-concurrency server-side JVM systems (JDK 21–25, Linux) executing mixed socket/file I/O and native C/C++ invocations (JNI, Panama FFM API, upcall callbacks) on virtual threads (Project Loom), subject to carrier-thread pinning and tail-latency (P₉₅, P₉₉) degradation. The scope is restricted to in-process carrier-pool isolation and reproducible JVM benchmarking under fixed memory budgets (Heap, RSS/NMT) and controlled GC, excluding external message brok
+
+Keywords: JVM microbenchmarking (JMH), environment isolation (cgroups, CPU pinning, Docker), Java Flight Recorder (JFR), eBPF, Native Memory Tracking (NMT/RSS), statistical reproducibility.
+
+Run at least 3 different tool queries (synonyms, narrower and broader formulations) and merge results without duplicates.
+
+OUTPUT: a table — title | authors | year | venue | DOI or arXiv ID | study type | one-sentence relevance to the question.
+
+RULES:
+- Every row must come from the tool output.
+- Quote, do not paraphrase, any finding you report (max 25 words).
+- Mark preprints explicitly.
+- At the end, list which queries you sent to the tool.
+```
+
+---
+
+> DATE: 2026-12-10
+> gemini-4-neon-medium
+> Gemini / CLI
+> [АВТ]
+
+Ітеративний скринінг і оцінювання релевантності (1–7) усіх джерел із пошукових сервісів та таблиць `Snowball` (`Litmaps`, `Connected Papers`, `ResearchRabbit`, `Inciteful`) у `pz4/library/relevant_head.md` за протоколом [[01_Review Specification Critic]].
+
+Що взято для ланцюжка:
+
+Виконувався після кожного додавання джерел із верифікацією DOI, років (`2020–2026`), абстрактів і статусу OA через OpenAlex та Unpaywall; сформовано таблицю зі **106 унікальних робіт** (`P01`–`P106`), із яких **40 включено (`ТАК`)** і **66 відхилено (`НІ`)**.
+
+Промпт:
+
+```
+ЗАДАЧА
+Проаналізуй джерела в @pz4/library/relevant_head.md TLDR в таблицях Sowball / ## Litmaps.
+Перевіряй на OpenAlex Unpaywall та отрмиуй абстракт та інші потрібні поля. Перевіряй правильність доі. Допустимі роки 2020-2026.
+Відбери релевантні роботи на основі пошуквого профілю в @pz4/01_search/01_Review Specification Critic.md
+Дай оцінку релевантності від 1 до 7. Обов'язково давай відповідь чому релеванта на оснві абстракту роботи.
+
+РЕЗУЛЬТАТ
+Запиши в @pz4/library/relevant_head.md реванті роботи в таблицю:
+тег (P<N>) | назва | оцінка релевантності 1-7 | Чому релевантна | Чи включати в копус ТАК / НІ
+
+Також додай тег у таблицю Snowball якщо ця увійде у основну таблицю
+```
+
+---
+
+> DATE: 2026-12-10
+> gemini-4-neon-medium
+> Gemini / CLI
+> [АВТ]
+
+Повний аудит усіх робіт у `pz4/library/relevant_head.md` через OpenAlex API та Unpaywall API з перевіркою відкритого доступу, відкликань, дублікатів і додаванням стовпця `Автори`.
+
+Що взято для ланцюжка:
+
+Переведено 13 закритих робіт у `НІ` (`E1`), виявлено 0 відкликаних (`E4`), уточнено рік `P38` (`2022`) та заповнено авторів для всіх записів основної таблиці.
+
+Промпт:
+
+```
+Перевір всі роботи в @[pz4/library/relevant_head.md] на OpenAllex та Unpaywall. Зміни статус роботи на включити -- НІ якщо вона:
+- невідкрита
+- відкликана
+- твердження співпадає із @[pz4/01_search/01_Review Specification Critic.md]
+- назва рік збігаються
+
+РЕЗУЛЬТАТ
+Оновлення онсновна таблиця, додано новий стовпчик: Автори
+```
+
+---
+
+> DATE: 2026-12-10
+> gemini-4-neon-medium
+> Gemini / CLI
+> [АВТ]
+
+Відбір 10–15 найсильніших і найрелевантніших рецензованих робіт (`6–7`) із `pz4/library/relevant_head.md` для формування ядра корпусу ПЗ4 та подальшого snowballing.
+
+Що взято для ланцюжка:
+
+Сформовано таблицю Топ-15 ядра корпусу ПЗ4 (`P66`, `P52`, `P53`, `P54`, `P73`, `P14`, `P61`, `P08`, `P29`, `P31`, `P37` та ін.) із DOI, обґрунтуванням релевантності й унікальністю кожної роботи.
+
+Промпт:
+
+```
+ЗАДАЧА
+На основі @[pz4/library/relevant_head.md] обери 10-15 найсильніших та відповідних робіт за @[pz4/01_search/01_Review Specification Critic.md] .
+Намагайся знйти найближчі роботи та найрелевантніші 6-7.
+
+РЕЗУЛЬТАТ
+В кінець @[pz4/library/relevant_head.md] додай таблицю:
+тег | назва | doi | чому релевантна | що відрізняє від інших
 ```
