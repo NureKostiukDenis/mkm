@@ -1,0 +1,373 @@
+{
+  "downloaded": [
+    {
+      "tag": "A03",
+      "file": "A03_2026_Charlak_JCSI_Comparative-analysis-reactive-programmin.pdf",
+      "url": "https://ph.pollub.pl/index.php/jcsi/article/download/9409/5517",
+      "size": "OK (564 KB)"
+    },
+    {
+      "tag": "A08",
+      "file": "A08_2026_Landau_IEEE-IPDPS_Beyond-Thread-States-Diagnosing.pdf",
+      "url": "https://arxiv.org/pdf/2605.25298",
+      "size": "OK (2178 KB)"
+    },
+    {
+      "tag": "A17",
+      "file": "A17_2025_Hanada_IEEE-Access_Service-Level-Objective-Aware.pdf",
+      "url": "https://ieeexplore.ieee.org/ielx8/6287639/10820123/11113294.pdf?arnumber=11113294",
+      "size": "OK (7944 KB)"
+    },
+    {
+      "tag": "A26",
+      "file": "A26_2023_Vlahakis_IEEE-TCNS_AIMD-Inspired-Switching-Control.pdf",
+      "url": "https://pureadmin.qub.ac.uk/ws/files/480570231/AIMD_switching_control_computing_networks_revised_manuscript_June23.pdf",
+      "size": "OK (2629 KB)"
+    },
+    {
+      "tag": "A27",
+      "file": "A27_2026_Su_IJCAI_Hybrid-Adaptive-Thread-Tuning.pdf",
+      "url": "https://arxiv.org/pdf/2608.06025",
+      "size": "OK (6139 KB)"
+    },
+    {
+      "tag": "A29",
+      "file": "A29_2026_Schiavio_ACM-SAC_Misleading-Microbenchmarks-Java-Virtual.pdf",
+      "url": "https://arxiv.org/pdf/2605.23570",
+      "size": "OK (658 KB)"
+    },
+    {
+      "tag": "A31",
+      "file": "A31_2025_Japke_IEEE-ACM-UCC_Investigating-Impact-Isolation-Synchroni.pdf",
+      "url": "https://arxiv.org/pdf/2511.03533",
+      "size": "OK (741 KB)"
+    },
+    {
+      "tag": "A38",
+      "file": "A38_2022_Fruth_Springer_Tell-Tale-Tail-Latencies.pdf",
+      "url": "https://arxiv.org/pdf/2107.11607",
+      "size": "OK (1325 KB)"
+    },
+    {
+      "tag": "A41",
+      "file": "A41_2022_Traini_EMSE_Towards-effective-assessment-steady.pdf",
+      "url": "https://arxiv.org/pdf/2209.15369",
+      "size": "OK (2889 KB)"
+    },
+    {
+      "tag": "A45",
+      "file": "A45_2024_Traini_ACM-ASE_AI-driven-Java-Performance.pdf",
+      "url": "https://arxiv.org/pdf/2408.05100",
+      "size": "OK (1422 KB)"
+    },
+    {
+      "tag": "A51",
+      "file": "A51_2026_Unknown_ATBP_Fork-Join-Java.pdf",
+      "url": "https://journals.ontu.edu.ua/index.php/atbp/article/download/3640/3899",
+      "size": "OK (993 KB)"
+    },
+    {
+      "tag": "A52",
+      "file": "A52_2026_Unknown_NaUKMA-Research-Papers-C_Vector-Computations-GraalVM-Foreign.pdf",
+      "url": "https://nrpcomp.ukma.edu.ua/article/download/380147/362023",
+      "size": "OK (2238 KB)"
+    },
+    {
+      "tag": "A59",
+      "file": "A59_2024_Zbarcea_Applied-Sciences_Migrating-Developing-Asynchronous-Multi.pdf",
+      "url": "https://www.mdpi.com/2076-3417/14/24/12062/pdf?version=1734961005",
+      "size": "OK (3508 KB)"
+    },
+    {
+      "tag": "A66",
+      "file": "A66_2023_Navarro_ACM-DEBS_Considerations-integrating-virtual-threa.pdf",
+      "url": "https://inria.hal.science/hal-04112339v1/document",
+      "size": "OK (725 KB)"
+    },
+    {
+      "tag": "A67",
+      "file": "A67_2025_Likus_ECMS_Analysis-Virtual-Threads-Spring.pdf",
+      "url": "https://www.scs-europe.net/dlib/2025/ecms2025acceptedpapers/0555_dis_ecms2025_0034.pdf",
+      "size": "OK (1752 KB)"
+    },
+    {
+      "tag": "A69",
+      "file": "A69_2023_Fumero_ACM-SIGPLAN-MPLR_Unified-Shared-Memory-Friend.pdf",
+      "url": "https://pure.manchester.ac.uk/ws/files/275958737/main.pdf",
+      "size": "OK (2402 KB)"
+    },
+    {
+      "tag": "A71",
+      "file": "A71_2025_Bahadur_IEEE-Access_PoolRunner-Extensible-Performance-Testin.pdf",
+      "url": "https://ieeexplore.ieee.org/ielx8/6287639/10820123/11020617.pdf?arnumber=11020617",
+      "size": "OK (4275 KB)"
+    },
+    {
+      "tag": "A83",
+      "file": "A83_2025_Japke_ACM-TOSEM_OpTime-Statically-Reducing-Execution.pdf",
+      "url": "https://arxiv.org/pdf/2501.12878",
+      "size": "OK (967 KB)"
+    },
+    {
+      "tag": "A86",
+      "file": "A86_2023_Japke_IEEE-ACM-UCC_The-Early-Microbenchmark-Catches.pdf",
+      "url": "https://arxiv.org/pdf/2311.04108",
+      "size": "OK (719 KB)"
+    },
+    {
+      "tag": "A93",
+      "file": "A93_2025_Wu_PVLDB_SafeLoad-Efficient-Admission-Control.pdf",
+      "url": "https://arxiv.org/pdf/2601.01888",
+      "size": "OK (4337 KB)"
+    },
+    {
+      "tag": "A97",
+      "file": "A97_2022_Zhao_ACM-SIGPLAN-PLDI_Low-latency-high-throughput.pdf",
+      "url": "https://arxiv.org/pdf/2210.17175",
+      "size": "OK (1020 KB)"
+    },
+    {
+      "tag": "A98",
+      "file": "A98_2026_Sirisha_IRJAEM_Evaluating-Sustainability-Scalability-Ja.pdf",
+      "url": "https://goldncloudpublications.com/index.php/irjaem/article/download/1355/1314",
+      "size": "OK (690 KB)"
+    },
+    {
+      "tag": "A113",
+      "file": "A113_2026_Reichelt_JOSS_MooBench-micro-benchmark-performance.pdf",
+      "url": "https://joss.theoj.org/papers/10.21105/joss.10400.pdf",
+      "size": "OK (381 KB)"
+    }
+  ],
+  "skipped": [],
+  "failed": [
+    {
+      "tag": "A09",
+      "title": "OCC Pinning: Optimizing Concurrent Computations through Thread Pinning",
+      "doi": "10.1145/3663338.3665829",
+      "filename": "A09_2024_Gandham_ACM-ApPLIED_OCC-Pinning-Optimizing-Concurrent.pdf",
+      "candidates": [
+        "https://dl.acm.org/doi/pdf/10.1145/3663338.3665829"
+      ],
+      "errors": [
+        "https://dl.acm.org/doi/pdf/10.1145/3663338.3665829 -> HTTP 403"
+      ]
+    },
+    {
+      "tag": "A13",
+      "title": "Jmvx: Fast Multi-threaded Multi-version Execution and Record-Replay for Managed Languages",
+      "doi": "10.1145/3689769",
+      "filename": "A13_2024_Schwartz_ACM-PACMPL-OOPSLA_Jmvx-Fast-Multi-threaded.pdf",
+      "candidates": [
+        "https://doi.org/10.1145/3689769"
+      ],
+      "errors": [
+        "https://doi.org/10.1145/3689769 -> HTTP 403"
+      ]
+    },
+    {
+      "tag": "A14",
+      "title": "REEF: Energy-Efficient, Application-QoS-Aware Thread Processing in Oversubscribed Server Environments",
+      "doi": "10.1145/3772052.3772269",
+      "filename": "A14_2025_Li_ACM-SoCC_REEF-Energy-Efficient-Application.pdf",
+      "candidates": [
+        "https://dl.acm.org/doi/pdf/10.1145/3772052.3772269"
+      ],
+      "errors": [
+        "https://dl.acm.org/doi/pdf/10.1145/3772052.3772269 -> HTTP 403"
+      ]
+    },
+    {
+      "tag": "A24",
+      "title": "Optimal Control Policy for Dynamic Thread Pool Sizing in Time-Constrained Batch Workloads",
+      "doi": "10.1145/3803291.3803340",
+      "filename": "A24_2026_Mehmood_ACM-ICICT_Optimal-Control-Policy-Dynamic.pdf",
+      "candidates": [
+        "https://dl.acm.org/doi/pdf/10.1145/3803291.3803340"
+      ],
+      "errors": [
+        "https://dl.acm.org/doi/pdf/10.1145/3803291.3803340 -> HTTP 403"
+      ]
+    },
+    {
+      "tag": "A28",
+      "title": "Stop When It Matters: Detectability-Guided Microbenchmarking for Performance Regression Testing",
+      "doi": "10.1145/3832783.3834367",
+      "filename": "A28_2026_Chen_IEEE-ACM-ASE_Stop-When-It-Matters.pdf",
+      "candidates": [
+        "https://dl.acm.org/doi/pdf/10.1145/3832783.3834367?download=true"
+      ],
+      "errors": [
+        "https://dl.acm.org/doi/pdf/10.1145/3832783.3834367?download=true -> HTTP 403"
+      ]
+    },
+    {
+      "tag": "A35",
+      "title": "CloudSafe-TP: Hybrid AI-Based SLO-Aware Predictive Thread-Pool Control for Distributed Cloud Backends",
+      "doi": "10.33411/ijist/1989",
+      "filename": "A35_2026_Bahadur_IJIST_CloudSafe-TP-Hybrid-AI.pdf",
+      "candidates": [
+        "https://journal.50sea.com/index.php/IJIST/article/download/1989/2936"
+      ],
+      "errors": [
+        "https://journal.50sea.com/index.php/IJIST/article/download/1989/2936 -> HTTP 404"
+      ]
+    },
+    {
+      "tag": "A36",
+      "title": "Impact of Event Batching Strategies on Latency and Throughput in Stream Processing Systems under Dynamic Load",
+      "doi": "10.7256/2454-0714.2026.2.78975",
+      "filename": "A36_2026_Zolotukhina_Paper_Impact-Event-Batching-Strategies.pdf",
+      "candidates": [
+        "https://doi.org/10.7256/2454-0714.2026.2.78975"
+      ],
+      "errors": [
+        "https://doi.org/10.7256/2454-0714.2026.2.78975 -> HTTP 502"
+      ]
+    },
+    {
+      "tag": "A37",
+      "title": "A Study of Java Microbenchmark Tail Latencies",
+      "doi": "10.1145/3578245.3584690",
+      "filename": "A37_2023_He_ACM_A-Study-Java-Microbenchmark.pdf",
+      "candidates": [
+        "https://dl.acm.org/doi/pdf/10.1145/3578245.3584690"
+      ],
+      "errors": [
+        "https://dl.acm.org/doi/pdf/10.1145/3578245.3584690 -> HTTP 403"
+      ]
+    },
+    {
+      "tag": "A40",
+      "title": "Iso: Request-Private Garbage Collection",
+      "doi": "10.1145/3729285",
+      "filename": "A40_2025_Qiu_ACM_Iso-Request-Private-Garbage.pdf",
+      "candidates": [
+        "https://dl.acm.org/doi/pdf/10.1145/3729285"
+      ],
+      "errors": [
+        "https://dl.acm.org/doi/pdf/10.1145/3729285 -> HTTP 403"
+      ]
+    },
+    {
+      "tag": "A42",
+      "title": "Rethinking Java Performance Analysis",
+      "doi": "10.1145/3669940.3707217",
+      "filename": "A42_2025_Blackburn_ACM-ASPLOS_Rethinking-Java-Performance-Analysis.pdf",
+      "candidates": [
+        "https://dl.acm.org/doi/pdf/10.1145/3669940.3707217"
+      ],
+      "errors": [
+        "https://dl.acm.org/doi/pdf/10.1145/3669940.3707217 -> HTTP 403"
+      ]
+    },
+    {
+      "tag": "A43",
+      "title": "Experimental Evaluation Methodology for the Era of No Steady Performance",
+      "doi": "10.1145/3839448",
+      "filename": "A43_2026_Antoch_ACM_Experimental-Evaluation-Methodology-Era.pdf",
+      "candidates": [
+        "https://dl.acm.org/doi/pdf/10.1145/3839448?download=true"
+      ],
+      "errors": [
+        "https://dl.acm.org/doi/pdf/10.1145/3839448?download=true -> HTTP 403"
+      ]
+    },
+    {
+      "tag": "A46",
+      "title": "AMBER: An AI-enabled Java Microbenchmark Harness Extension to Dynamically Terminate Warm-up Iterations",
+      "doi": "10.1016/j.scico.2026.103487",
+      "filename": "A46_2026_Trovato_Sci-Comput-Program_AMBER-AI-enabled-Java.pdf",
+      "candidates": [
+        "https://doi.org/10.1016/j.scico.2026.103487"
+      ],
+      "errors": [
+        "https://doi.org/10.1016/j.scico.2026.103487 -> too small (2718 bytes)"
+      ]
+    },
+    {
+      "tag": "A49",
+      "title": "G1HeapVis: Visualizing and Measuring Heap Fragmentation",
+      "doi": "10.1145/3777884.3796985",
+      "filename": "A49_2026_Kachur_ACM-SPEC-ICPE_G1HeapVis-Visualizing-Measuring-Heap.pdf",
+      "candidates": [
+        "https://doi.org/10.1145/3777884.3796985"
+      ],
+      "errors": [
+        "https://doi.org/10.1145/3777884.3796985 -> HTTP 403"
+      ]
+    },
+    {
+      "tag": "A53",
+      "title": "Mitigating Application Resource Overload with Targeted Task Cancellation",
+      "doi": "10.1145/3731569.3764835",
+      "filename": "A53_2025_Hu_Atropos-ACM-SOSP_Mitigating-Application-Resource-Overload.pdf",
+      "candidates": [
+        "https://doi.org/10.1145/3731569.3764835"
+      ],
+      "errors": [
+        "https://doi.org/10.1145/3731569.3764835 -> HTTP 403"
+      ]
+    },
+    {
+      "tag": "A76",
+      "title": "Deep Analysis of Containerized Web Server Performance Using eBPF-Captured Data",
+      "doi": "10.1002/tee.70070",
+      "filename": "A76_2025_Takagaki_IEEJ-Trans-EEE_Deep-Analysis-Containerized-Web.pdf",
+      "candidates": [
+        "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/tee.70070"
+      ],
+      "errors": [
+        "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/tee.70070 -> HTTP 403"
+      ]
+    },
+    {
+      "tag": "A80",
+      "title": "Pushing Performance Isolation Boundaries into Application with pBox",
+      "doi": "10.1145/3600006.3613159",
+      "filename": "A80_2023_Hu_ACM-SOSP_Pushing-Performance-Isolation-Boundaries.pdf",
+      "candidates": [
+        "https://dl.acm.org/doi/pdf/10.1145/3600006.3613159"
+      ],
+      "errors": [
+        "https://dl.acm.org/doi/pdf/10.1145/3600006.3613159 -> HTTP 403"
+      ]
+    },
+    {
+      "tag": "A82",
+      "title": "Composition Masking and the Limits of Aggregated Tail-Latency Metrics Under Heterogeneous Workloads",
+      "doi": "10.1109/ACCESS.2026.3738411",
+      "filename": "A82_2026_Pintye_IEEE-Access_Composition-Masking-Limits-Aggregated.pdf",
+      "candidates": [
+        "https://doi.org/10.1109/access.2026.3738411"
+      ],
+      "errors": [
+        "https://doi.org/10.1109/access.2026.3738411 -> too small (0 bytes)"
+      ]
+    },
+    {
+      "tag": "A87",
+      "title": "A Methodology and Framework to Determine the Isolation Capabilities of Virtualisation Technologies",
+      "doi": "10.1145/3578244.3583728",
+      "filename": "A87_2023_Volpert_ACM-SPEC-ICPE_A-Methodology-Framework-Determine.pdf",
+      "candidates": [
+        "https://dl.acm.org/doi/pdf/10.1145/3578244.3583728"
+      ],
+      "errors": [
+        "https://dl.acm.org/doi/pdf/10.1145/3578244.3583728 -> HTTP 403"
+      ]
+    },
+    {
+      "tag": "A108",
+      "title": "FCoral: A Framework for Fine-grained Concurrency Evaluation Across Programming Language Runtimes",
+      "doi": "10.1145/3847668",
+      "filename": "A108_2026_Shi_ACM-TACO_FCoral-Framework-Fine-grained.pdf",
+      "candidates": [
+        "https://dl.acm.org/doi/pdf/10.1145/3847668?download=true"
+      ],
+      "errors": [
+        "https://dl.acm.org/doi/pdf/10.1145/3847668?download=true -> HTTP 403"
+      ]
+    }
+  ]
+}
