@@ -1,6 +1,9 @@
 ---
 tags:
 Related:
+  - "[[Final]]"
+  - "[[09_Final PZ3 Synthesis]]"
+  - "[[09_Final PZ4 Synthesis]]"
 Date: 2026-12-14
 ---
 
