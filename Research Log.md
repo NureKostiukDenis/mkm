@@ -3234,14 +3234,14 @@ OUTPUT
 > DATE: 2026-12-15
 > Auto
 > Notebook LLM
-> Related: [[Traceability]], [[Method Map]]
+> Related: [[old Traceability]], [[old Method Map]]
 > [MB]
 
 Стрес-тест 3 пунктів наукової новизни проти корпусу ПЗ4 у [[09_Novelty Stress Test]].
 
 Що взято для ланцюжка:
 
-Підтверджено рівні всіх 3 пунктів новизни з точковими уточненнями для Пунктів 1 і 3; використано у [[Traceability]] та [[Method Map]].
+Підтверджено рівні всіх 3 пунктів новизни з точковими уточненнями для Пунктів 1 і 3; використано у [[old Traceability]] та [[old Method Map]].
 
 Промпт:
 
@@ -3268,7 +3268,7 @@ OUTPUT
 > DATE: 2026-12-15
 > gemini-4-neon-medium
 > Gemini / CLI (Web Search `semanticscholar.org` + OpenAlex API)
-> Related: [[09_Novelty Stress Test]], [[Traceability]], [[Method Map]]
+> Related: [[09_Novelty Stress Test]], [[old Traceability]], [[old Method Map]]
 > [ABT]
 
 Зовнішня перевірка поза корпусом (фільтр `2025–2026`) для **Пункту 1 наукової новизни** (`[Вперше запропоновано]` у [[09_Novelty Stress Test]]) за ключовими словами методу покласово-чутливої ізоляції та адаптивного керування конкурентністю на нативній межі `JNI`/`Panama FFM` у JVM Virtual Threads.

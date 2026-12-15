@@ -10,8 +10,8 @@ Additional:
   - abt
 Related:
   - "[[09_Novelty Stress Test]]"
-  - "[[Traceability]]"
-  - "[[Method Map]]"
+  - "[[old Traceability]]"
+  - "[[old Method Map]]"
   - "[[Research Log]]"
 ---
 
