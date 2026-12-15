@@ -14,6 +14,8 @@ Date: 2026-11-08
 
 ---
 
+# ПЗ 1
+
 > DATE: 2026-11-08
 > Auto-Thinking
 > ChatGPT
@@ -175,7 +177,7 @@ Do not expose private chain-of-thought.
 
 ---
 
-> DATE: 10.11.2026
+> DATE: 2026-11-10
 > antigravity-3.8-flash-high
 > CLI
 > [ABT]
@@ -723,6 +725,8 @@ For each provide:
 ```
 
 ---
+
+# ПЗ 2
 
 > DATE: 2026-12-05
 > gemini-4-neon-medium
@@ -1329,6 +1333,8 @@ Recommended revised topic wording
 
 ---
 
+# ПЗ 3
+
 > DATE: 2026-12-05
 > gemini-4-neon-medium
 > Gemini
@@ -1419,7 +1425,7 @@ E. Шумові терміни
 > DATE: 2026-12-07
 > gemini-4-neon-medium
 > Gemini / CLI
-> [АВТ]
+> [ABT]
 
 Фільтрація та аналіз результатів запиту `hf-1.json` (Hugging Face Papers) у `pz3/01_arxiv/02_journal.md`.
 
@@ -1449,7 +1455,7 @@ E. Шумові терміни
 > DATE: 2026-12-08
 > gemini-4-neon-medium
 > Gemini / CLI
-> [АВТ]
+> [ABT]
 
 Фільтрація та аналіз результатів запиту `hf-2.json` (Hugging Face Papers) у `pz3/01_arxiv/02_journal.md`.
 
@@ -1479,7 +1485,7 @@ E. Шумові терміни
 > DATE: 2026-12-08
 > gemini-4-neon-medium
 > Gemini / CLI
-> [АВТ]
+> [ABT]
 
 Фільтрація та аналіз результатів запиту `hf-3.json` (Hugging Face Papers) у `pz3/01_arxiv/02_journal.md`.
 
@@ -1509,7 +1515,7 @@ E. Шумові терміни
 > DATE: 2026-12-08
 > gemini-4-neon-medium
 > Gemini / CLI
-> [АВТ]
+> [ABT]
 
 Фільтрація та аналіз результатів запиту `hf-4.json` (Hugging Face Papers) у `pz3/01_arxiv/02_journal.md`.
 
@@ -1539,7 +1545,7 @@ E. Шумові терміни
 > DATE: 2026-12-08
 > gemini-4-neon-medium
 > Gemini / CLI
-> [АВТ]
+> [ABT]
 
 Фільтрація та аналіз результатів запиту `hf-5.json` (Hugging Face Papers) у `pz3/01_arxiv/02_journal.md`.
 
@@ -1569,7 +1575,7 @@ E. Шумові терміни
 > DATE: 2026-12-08
 > gemini-4-neon-medium
 > Gemini / CLI
-> [АВТ]
+> [ABT]
 
 Фільтрація та аналіз результатів 5 пошукових запитів Zenodo (`pz3/01_arxiv/results/zenodo/head.md`) у `pz3/01_arxiv/02_journal.md`.
 
@@ -1600,7 +1606,7 @@ E. Шумові терміни
 > DATE: 2026-12-08
 > gemini-4-neon-medium
 > Gemini / CLI
-> [АВТ]
+> [ABT]
 
 Автоматизований скринінг усіх 36 кандидатів (`P01`–`P36`) через arXiv API та Zenodo API з оцінкою релевантності (1–5) і кодами виключення (`E1`–`E6`) у `pz3/01_arxiv/02_journal.md`.
 
@@ -1630,7 +1636,7 @@ Include YES/NO | Причина (код критерію). Напиши окре
 > DATE: 2026-12-08
 > gemini-4-neon-medium
 > Gemini / CLI
-> [АВТ]
+> [ABT]
 
 Оцінка довіри до 19 включених джерел (`Include = YES`) за опублікованими версіями, цитуваннями, відкритими обговореннями та відповідністю дизайну оцінювання у `pz3/01_arxiv/03_confidence.md`.
 
@@ -1655,9 +1661,15 @@ Include YES/NO | Причина (код критерію). Напиши окре
 > DATE: 2026-12-08
 > gemini-4-neon-medium
 > Gemini / CLI
-> [АВТ]
+> [ABT]
 
-Промпт: 
+Перейменування PDF-файлів препринтів у `pz3/03_works/` за єдиним патерном `<tag>_<archive>_<year>_<FirstAuthor>_<short-title>.pdf` на основі таблиці «Витягнуті результати» в `pz3/01_arxiv/02_journal.md`.
+
+Що взято для ланцюжка:
+
+Стандартизовано імена файлів корпусу препринтів `P01`–`P26` у `pz3/03_works/` для подальшого аналізу в NotebookLM і верифікації.
+
+Промпт:
 
 ```
 ЗАДАЧА
@@ -1703,10 +1715,12 @@ Include YES/NO | Причина (код критерію). Напиши окре
 
 ---
 
+# ПЗ 4
+
 > DATE: 2026-12-09
 > gemini-4-neon-medium
 > Gemini / CLI
-> [АВТ]
+> [ABT]
 
 Формування початкового профілю та специфікації систематичного огляду у `pz4/00_init/Profile.md` на основі результатів ПЗ1–ПЗ3 без змішування корпусів.
 
@@ -1814,7 +1828,7 @@ OUTPUT
 > DATE: 2026-12-09
 > Fast
 > Consensus
-> [АВТ]
+> [ABT]
 
 Перевірка двох тверджень «так/ні» (накладні витрати FFM vs JNI та ефективність семафорного `backpressure` з обмеженою конкурентністю) у [[03_consensus]] за фільтром `2022–2026, Open access`.
 
@@ -2008,7 +2022,7 @@ RULES:
 > DATE: 2026-12-10
 > gemini-4-neon-medium
 > Gemini / CLI
-> [АВТ]
+> [ABT]
 
 Ітеративний скринінг і оцінювання релевантності (1–7) усіх джерел із пошукових сервісів та таблиць `Snowball` (`Litmaps`, `Connected Papers`, `ResearchRabbit`, `Inciteful`) у `pz4/library/relevant_head.md` за протоколом [[01_Review Specification Critic]].
 
@@ -2037,7 +2051,7 @@ RULES:
 > DATE: 2026-12-10
 > gemini-4-neon-medium
 > Gemini / CLI
-> [АВТ]
+> [ABT]
 
 Повний аудит усіх робіт у `pz4/library/relevant_head.md` через OpenAlex API та Unpaywall API з перевіркою відкритого доступу, відкликань, дублікатів і додаванням стовпця `Автори`.
 
@@ -2063,7 +2077,7 @@ RULES:
 > DATE: 2026-12-10
 > gemini-4-neon-medium
 > Gemini / CLI
-> [АВТ]
+> [ABT]
 
 Відбір 10–15 найсильніших і найрелевантніших рецензованих робіт (`6–7`) із `pz4/library/relevant_head.md` для формування ядра корпусу ПЗ4 та подальшого snowballing.
 
@@ -2568,15 +2582,21 @@ OUTPUT:
 Напиши оцінку правдивості твредження 0 (не відповідає), 3(частково відповідає), 7 (відповідає зазначеному). Запиши в таблицю владіації втреджень @pz4/03_validation/00_head.md
 ```
 
-# PZ5
+# ПЗ 5
 
 ---
 
 > DATE: 2026-12-14
 > gemini-4-neon-medium
 > Gemini / CLI
-> Related: 
+> Related: [[Revision Card]]
 > [ABT]
+
+Пряме цитування вихідного стану паспорта теми з ПЗ1 (`pz1/report/body.tex`) для заповнення колонки «Що було» у [[Revision Card]].
+
+Що взято для ланцюжка:
+
+Зафіксовано вихідні формулювання проблеми, gap, RQ, гіпотези, об’єкта/предмета та типу артефакту ПЗ1 для порівняння з ПЗ2–ПЗ4.
 
 Промпт:
 
@@ -2601,8 +2621,14 @@ OUTPUT:
 > DATE: 2026-12-14
 > gemini-4-neon-medium
 > Gemini / CLI
-> Related: 
+> Related: [[Revision Card]]
 > [ABT]
+
+Пряме цитування результатів ПЗ2–ПЗ4 (`Final.md`, `09_Final PZ3 Synthesis.md`, `09_Final PZ4 Synthesis.md`) для заповнення колонки «Що показали ПЗ2–ПЗ4» у [[Revision Card]].
+
+Що взято для ланцюжка:
+
+Зафіксовано еволюцію проблеми, прогалин `GAP-01`–`GAP-03`, RQ, гіпотези, предмета та перехід типу артефакту від тесту до механізму адаптивного керування.
 
 Промпт:
 
@@ -2628,8 +2654,14 @@ Synthesis.md] зроби висновки:
 > DATE: 2026-12-14
 > gemini-4-neon-medium
 > Gemini / CLI
-> Related: 
+> Related: [[Top Relevant Sources]], [[06_Triangulated Gap Map]], [[00_master_table]]
 > [ABT]
+
+Відбір найчастіше цитованих джерел із [[06_Triangulated Gap Map]] (разом із роботами щодо `backpressure`/AIMD і кафедральними `D02`, `D03`) у [[Top Relevant Sources]].
+
+Що взято для ланцюжка:
+
+Сформовано опорний реєстр релевантних джерел із метаданими з [[00_master_table]] для побудови постановки проблеми ПЗ5.
 
 Промпт:
 
