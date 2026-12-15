@@ -6,6 +6,7 @@ Service: Notebook LLM
 Model: Auto
 Relevance:
 Additional:
+  - mb
 Related:
 ---
 

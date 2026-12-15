@@ -3268,10 +3268,10 @@ OUTPUT
 > DATE: 2026-12-15
 > gemini-4-neon-medium
 > Gemini / CLI (Web Search: `semanticscholar.org`, `arxiv.org`)
-> Related: [[09_Traceability Auditor]], [[09_Novelty Stress Test]], [[Traceability]], [[Method Map]]
+> Related: [[10_Traceability Auditor]], [[09_Novelty Stress Test]], [[Traceability]], [[Method Map]]
 > [ABT]
 
-Зовнішня перевірка поза корпусом (фільтр `2025–2026`) для пункту наукової новизни рівня **«вперше запропоновано»** з [[09_Traceability Auditor]] та [[09_Novelty Stress Test]] (*«метод покласової внутрішньо-JVM ізоляції та адаптивного керування конкурентністю на межі JNI/FFM проти composition masking»*).
+Зовнішня перевірка поза корпусом (фільтр `2025–2026`) для пункту наукової новизни рівня **«вперше запропоновано»** з [[10_Traceability Auditor]] та [[09_Novelty Stress Test]] (*«метод покласової внутрішньо-JVM ізоляції та адаптивного керування конкурентністю на межі JNI/FFM проти composition masking»*).
 
 Що взято для ланцюжка:
 

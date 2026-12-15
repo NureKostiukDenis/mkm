@@ -6,6 +6,7 @@ Service: Gemini
 Model: gemini-4-neon-medium
 Relevance:
 Additional:
+  - mb
 Related:
 ---
 
