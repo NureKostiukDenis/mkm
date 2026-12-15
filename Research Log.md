@@ -3267,28 +3267,29 @@ OUTPUT
 
 > DATE: 2026-12-15
 > gemini-4-neon-medium
-> Gemini / CLI (Web Search `semanticscholar.org` + OpenAlex API)
-> Related: [[09_Novelty Stress Test]], [[old Traceability]], [[old Method Map]]
+> Gemini / CLI (Web Search: `semanticscholar.org`, `arxiv.org`)
+> Related: [[09_Traceability Auditor]], [[09_Novelty Stress Test]], [[Traceability]], [[Method Map]]
 > [ABT]
 
-Зовнішня перевірка поза корпусом (фільтр `2025–2026`) для **Пункту 1 наукової новизни** (`[Вперше запропоновано]` у [[09_Novelty Stress Test]]) за ключовими словами методу покласово-чутливої ізоляції та адаптивного керування конкурентністю на нативній межі `JNI`/`Panama FFM` у JVM Virtual Threads.
+Зовнішня перевірка поза корпусом (фільтр `2025–2026`) для пункту наукової новизни рівня **«вперше запропоновано»** з [[09_Traceability Auditor]] та [[09_Novelty Stress Test]] (*«метод покласової внутрішньо-JVM ізоляції та адаптивного керування конкурентністю на межі JNI/FFM проти composition masking»*).
 
 Що взято для ланцюжка:
 
-Підтверджено відсутність прямих аналогів Пункту 1 за `2025–2026` роки поза корпусом (рівень **«вперше запропоновано»** зберігається). Прямий анонімний API Semantic Scholar повертав `HTTP 429` без ключа, тому перевірку виконано через веб-пошук із пріоритетом `semanticscholar.org` / `arXiv` / `ACM` / `IEEE` та відкритий API **OpenAlex** (`publication_year:2025-2026`).
+Підтверджено відсутність прямих наукових аналогів поза корпусом за `2025–2026` роки — рівень **«вперше запропоновано»** зберігається для цільового синтезу (покласова внутрішньо-JVM ізоляція й адаптивне керування конкурентністю на межі `JNI`/`Panama FFM` у віртуальних потоках `JDK 21–25` проти *composition masking* без змін JVM/ОС).
 
-| Система / запит (`2025–2026`) | Кількість | Найближчі знайдені роботи | Чи загрожує Пункту 1 |
+| Система / пошуковий запит (`2025–2026`) | Результат | Найближчі знайдені джерела | Чи загрожує пункту «вперше запропоновано» |
 | --- | --- | --- | --- |
-| OpenAlex: `virtual threads JVM pinning JNI FFM` | `0` | — | Ні (перетин порожній) |
-| OpenAlex: `conformal prediction AIMD concurrency control tail latency JVM` | `0` | — | Ні (перетин порожній) |
-| OpenAlex: `"Foreign Function" "virtual threads" Java` | `9` | Оглядові книги/статті про Java 22–25 (напр., `10.1007/979-8-8688-2385-5`) | Ні (немає методу ізоляції чи регулятора) |
-| OpenAlex: `"virtual threads" pinning Java` | `29` | *Choosing a Concurrency Model for Agentic AI Orchestration in Java...* (`10.5281/zenodo.21861975`, 2026); *Million-Request Java* (`10.5281/zenodo.20666234`, 2025) | Ні (порівняння моделей конкурентності без межі `JNI`/`FFM` і без *class-aware* контролера) |
-| OpenAlex + Web (`semanticscholar.org`/`arXiv`): `virtual threads JVM backpressure adaptive concurrency control` / `class-aware tail latency P99` | `32` / `36` | *Dispatch Control for Priority-Based, Multi-Tenant Workflows...* (`arXiv:2611.02926`, 2026); *TwinString* (*PACMPL*, `10.1145/3839503`, 2026); *Monitor, Mitigate, Moderate: Backpressure in Stream Benchmark Generators* (*ICPE*, `10.1145/3777911.3800700`, 2026); *Towards Runtime-Aware Observability for Java Virtual Threads* (`arXiv:2611.14999`, 2026 — уже є в `00_master_table.md` як `A04`) | Ні (суміжні домени: multi-tenant rate limits, off-heap рядки, генератори бенчмарків, eBPF-спостережуваність — без захисту пулу носіїв на межі `JNI`/`FFM`) |
+| `semanticscholar.org` / `arxiv.org`: `"virtual threads" ("JNI" OR "Panama" OR "FFM") ("P99" OR "tail latency" OR "isolation" OR "concurrency control") 2025 2026` | **0** релевантних наукових праць на перетині | Праці 2025–2026 рр. розглядають окремо: еволюцію Virtual Threads (`JEP 491`, JDK 24/25), безпеку/zero-copy у `Panama FFM` та ізоляцію хвостових затримок мікросервісів | **Ні** (прямий перетин у наукових базах порожній) |
+| `semanticscholar.org`: `("class-aware" OR "composition masking") ("isolation" OR "concurrency control" OR "backpressure" OR "tail latency") 2025 OR 2026` | **1** точна наукова праця | *Composition Masking and the Limits of Aggregated Tail-Latency Metrics under Heterogeneous Workloads* — Pintye, Kovács, Lovas (*IEEE Access*, Vol. 14, pp. 157677–157700, 2026) — **уже в корпусі як `A82`** | **Ні** (лише формалізація проблеми *composition masking* без реалізації контролера JVM/Virtual Threads; поза корпусом нових реалізацій не виявлено) |
+| `semanticscholar.org` + Web: `"virtual threads" Java ("backpressure" OR "adaptive concurrency" OR "pinning" OR "JNI" OR "Foreign Function") 2025 OR 2026` | **0** рецензованих праць із методом; інженерні блоги | Технічні огляди (`InfoQ`, `SapMachine`, інженерні блоги 2025–2026): підтверджують збереження нативного *pinning* у `JNI`/`FFM` після `JEP 491` та радять ручні `Semaphore` або зовнішній *rate limiting* | **Ні** (немає формального методу покласової внутрішньо-JVM ізоляції й адаптивного керування конкурентністю проти *composition masking*) |
+| `semanticscholar.org` + Web: `"Java virtual threads" "carrier" pinning native "backpressure" OR "load shedding" OR "isolation" 2025 2026` | **0** рецензованих праць на межі `JNI`/`FFM`; інженерні статті | Практичні публікації описують загальні патерни AIMD / *load shedding* або `Semaphore` для зовнішніх залежностей (БД, зовнішні API) без прив’язки до `JNI`/`FFM` *carrier pinning* | **Ні** (не адресовано нативну межу JVM і покласове *composition masking*) |
 
 Промпт:
 
 ```
-@[pz5/01_llm/09_Novelty Stress Test.md]
+ЗАДАЧА
+Для пункту з рівнем «вперше запропоновано» @[pz5/01_llm/09_Traceability Auditor.md] @[pz5/01_llm/09_Novelty Stress Test.md] виконайте ручну перевірку поза корпусом: Semantic Scholar або Asta Paper Finder за ключовими словами пункту, фільтр 2025–2026. Результат має бути записаний у журнал.
 
-Для пункту з рівнем «вперше запропоновано» виконайте ручну перевірку поза корпусом: Semantic Scholar або Asta Paper Finder за ключовими словами пункту, фільтр 2025–2026. Результат має бути записаний у журнал.
+РЕЗУЛЬТАТ
+Запиши результат у журнал @[Research Log.md] . Заміни старі данні в ньому.
 ```
