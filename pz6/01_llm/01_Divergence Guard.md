@@ -2,11 +2,19 @@
 Date: 2026-12-19
 tags:
   - AI
-Service:
-Model:
+  - pz6
+  - ideation
+Service: Gemini
+Model: gemini-4-neon-medium
 Relevance:
 Additional:
+  - mb
 Related:
+  - "[[Frame]]"
+  - "[[Idea Bank]]"
+  - "[[00_Structured Ideation Facilitator]]"
+  - "[[02_Clusters]]"
+  - "[[02_Morphological Matrix]]"
 ---
 
 # PROMPT

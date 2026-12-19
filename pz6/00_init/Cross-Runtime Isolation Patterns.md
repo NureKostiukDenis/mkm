@@ -1,10 +1,11 @@
 ---
 tags:
-  - architecture
   - pz6
+  - architecture
 Related:
   - "[[Frame]]"
   - "[[Idea Bank]]"
+  - "[[02_Morphological Matrix]]"
   - "[[Apparatus]]"
 Date: 2026-12-18
 ---

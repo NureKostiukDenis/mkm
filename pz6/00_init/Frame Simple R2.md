@@ -1,5 +1,7 @@
 ---
 tags:
+  - pz6
+  - framing
 Related:
   - "[[Frame]]"
   - "[[Frame Simple]]"

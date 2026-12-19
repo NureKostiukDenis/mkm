@@ -2,6 +2,8 @@
 Date: 2026-12-18
 tags:
   - AI
+  - pz6
+  - ideation
 Service: Gemini
 Model: gemini-4-neon-high
 Relevance:
@@ -9,6 +11,7 @@ Additional:
 Related:
   - "[[Frame]]"
   - "[[Idea Bank]]"
+  - "[[01_Divergence Guard]]"
 ---
 
 # PROMPT

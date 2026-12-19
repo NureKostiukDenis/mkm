@@ -1,7 +1,15 @@
 ---
 tags:
+  - pz6
+  - framing
 Related:
   - "[[03_Root Cause Challenger#Виправлене базове HMW (HMW 2 — v2)]]"
+  - "[[Apparatus]]"
+  - "[[09_Final PZ4 Synthesis]]"
+  - "[[Frame Simple]]"
+  - "[[Frame Simple R2]]"
+  - "[[Idea Bank]]"
+  - "[[Cross-Runtime Isolation Patterns]]"
 Date: 2026-12-17
 ---
 

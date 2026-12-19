@@ -1,7 +1,11 @@
 ---
 tags:
+  - pz6
+  - framing
 Related:
   - "[[Frame]]"
+  - "[[Frame Simple R2]]"
+  - "[[Idea Bank]]"
   - "[[03_Root Cause Challenger#Виправлене базове HMW (HMW 2 — v2)]]"
 Date: 2026-12-17
 ---
