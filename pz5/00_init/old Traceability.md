@@ -3,7 +3,7 @@ tags:
   - AI
 Related:
   - "[[Problem Statment]]"
-  - "[[06_]]"
+  - "[[mkm/pz5/01_llm/old/06_]]"
   - "[[07_Research Strategy Advisor]]"
   - "[[Strategy]]"
   - "[[09_Novelty Stress Test]]"
