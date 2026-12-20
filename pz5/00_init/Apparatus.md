@@ -2,7 +2,7 @@
 tags:
 Related:
   - "[[Problem Statment]]"
-  - "[[Strategy]]"
+  - "[[mkm/pz5/00_init/Strategy]]"
   - "[[04a_RQ & Hypothesis Examiner]]"
   - "[[08a_Forecast Evidence Builder]]"
   - "[[09_Apparatus Consistency Examiner]]"

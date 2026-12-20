@@ -5,7 +5,7 @@ Related:
   - "[[04_RQ & Hypothesis Examiner]]"
   - "[[mkm/pz5/01_llm/old/06_]]"
   - "[[07_Research Strategy Advisor]]"
-  - "[[Strategy]]"
+  - "[[mkm/pz5/00_init/Strategy]]"
   - "[[09_Novelty Stress Test]]"
   - "[[old Traceability]]"
   - "[[00_master_table]]"

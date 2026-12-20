@@ -3,7 +3,7 @@ tags:
 Related:
   - "[[Apparatus]]"
   - "[[12_ЧЕРНЕТКА ВСТУПУ UA EN]]"
-  - "[[Strategy]]"
+  - "[[mkm/pz5/00_init/Strategy]]"
   - "[[Problem Statment]]"
 Date: 2026-12-15
 ---

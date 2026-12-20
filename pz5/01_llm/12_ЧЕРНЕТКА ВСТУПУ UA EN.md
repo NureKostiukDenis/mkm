@@ -10,7 +10,7 @@ Additional:
   - abt
 Related:
   - "[[Problem Statment]]"
-  - "[[Strategy]]"
+  - "[[mkm/pz5/00_init/Strategy]]"
   - "[[Apparatus]]"
   - "[[04a_RQ & Hypothesis Examiner]]"
   - "[[Traceability]]"

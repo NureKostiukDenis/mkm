@@ -5,7 +5,7 @@ Related:
   - "[[Problem Statment]]"
   - "[[mkm/pz5/01_llm/old/06_]]"
   - "[[07_Research Strategy Advisor]]"
-  - "[[Strategy]]"
+  - "[[mkm/pz5/00_init/Strategy]]"
   - "[[09_Novelty Stress Test]]"
 Date: 2026-12-15
 ---
