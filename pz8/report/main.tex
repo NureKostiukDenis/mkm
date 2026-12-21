@@ -1,5 +1,9 @@
 \documentclass{../../nure}
 
+\usepackage[style=numeric,sorting=none,backend=biber]{biblatex}
+\addbibresource{bibliography.bib}
+\AtEveryBibitem{\clearlist{language}}
+
 \includeonly{
 title,
 body,
@@ -15,6 +19,6 @@ conclusion,
 % \include{introduction}
 \include{body}
 \include{conclusion}
-% \include{bibliography}
+\include{bibliography}
 
 \end{document}
