@@ -323,9 +323,9 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \RequirePackage{longtable}
 \RequirePackage{caption}
-\DeclareCaptionLabelFormat{tablecap}{Таблиця #2}
+\DeclareCaptionLabelFormat{tablecap}{\hspace*{5ex}Таблиця #2}
 \captionsetup[table]{
-format=hang,
+format=plain,
 margin=0em,
 indention=0em,
 singlelinecheck=false,
@@ -340,14 +340,14 @@ aboveskip=0pt
 	\begingroup\centering
 	\setlength{\LTpre}{12pt}
 	\setlength{\LTpost}{12pt}
-	\setlength{\LTcapwidth}{0pt}
+	\setlength{\LTcapwidth}{\textwidth}
 	\begin{longtable}{#1}
 		\kill
 		\caption{#2}\label{#3}\\
 		#4
 		\endfirsthead
 		\kill
-		\caption*{Продовження таблиці \thetable}\\
+		\caption*{\leavevmode\hspace*{5ex}Продовження таблиці \thetable}\\
 		#4
 		\endhead
 		\hline
@@ -365,12 +365,12 @@ aboveskip=0pt
 \DefTblrTemplate{caption-tag}{default}{Таблиця~\thetable}
 \DefTblrTemplate{caption-sep}{default}{~--~}
 \DefTblrTemplate{caption}{default}{%
-    \raggedright\UseTblrTemplate{caption-tag}{default}%
+    \noindent\hspace*{5ex}\UseTblrTemplate{caption-tag}{default}%
     \UseTblrTemplate{caption-sep}{default}%
     \UseTblrTemplate{caption-text}{default}\par%
 }
 \DefTblrTemplate{capcont}{default}{%
-    \raggedright Продовження таблиці~\thetable\par%
+    \noindent\hspace*{5ex}Продовження таблиці~\thetable\par%
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
