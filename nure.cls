@@ -160,29 +160,74 @@
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\titleformat{\chapter}[block]
-    {\filcenter\bfseries}
-    {\MakeUppercase{\thechapter~}}
-    {0pt}
-    {\MakeUppercase}[\global\@nure@inheadingfalse]
+\def\@nure@kw@center{center}
+\def\@nure@kw@left{left}
 
-\titleformat{name=\chapter,numberless}[block]
-    {\filcenter\bfseries}
-    {}
-    {0pt}
-    {\MakeUppercase}[\global\@nure@inheadingfalse]
+\newcommand{\@nure@chapter@center}{%
+    \titleformat{\chapter}[block]
+        {\filcenter\bfseries}
+        {\MakeUppercase{\thechapter~}}
+        {0pt}
+        {\MakeUppercase}[\global\@nure@inheadingfalse]%
+    \titleformat{name=\chapter,numberless}[block]
+        {\filcenter\bfseries}
+        {}
+        {0pt}
+        {\MakeUppercase}[\global\@nure@inheadingfalse]%
+    \titlespacing*{\chapter}{0pt}{-30pt}{12pt}%
+    \titlespacing*{name=\chapter,numberless}{0pt}{-30pt}{12pt}%
+}
+
+\newcommand{\@nure@chapter@left}{%
+    \titleformat{\chapter}[block]
+        {\normalsize}
+        {\hspace*{5ex}\thechapter}
+        {0.4em}
+        {}[\global\@nure@inheadingfalse]%
+    \titleformat{name=\chapter,numberless}[block]
+        {\normalsize}
+        {}
+        {0pt}
+        {\hspace*{5ex}}[\global\@nure@inheadingfalse]%
+    \ifdim\pagetotal=0pt
+        \titlespacing*{\chapter}{0pt}{-30pt}{12pt}%
+        \titlespacing*{name=\chapter,numberless}{0pt}{-30pt}{12pt}%
+    \else
+        \titlespacing*{\chapter}{0pt}{12pt}{12pt}%
+        \titlespacing*{name=\chapter,numberless}{0pt}{12pt}{12pt}%
+    \fi
+}
+
+\@nure@chapter@center
+
+\NewCommandCopy{\@nure@orig@chapter}{\chapter}
+\RenewDocumentCommand{\chapter}{s o m}{%
+    \IfNoValueTF{#2}{%
+        \@nure@chapter@center
+        \IfBooleanTF{#1}{\@nure@orig@chapter*{#3}}{\@nure@orig@chapter{#3}}%
+    }{%
+        \def\@nure@opt{#2}%
+        \ifx\@nure@opt\@nure@kw@left
+            \let\@nure@saved@clearpage\clearpage
+            \let\@nure@saved@cleardoublepage\cleardoublepage
+            \let\clearpage\relax
+            \let\cleardoublepage\relax
+            \@nure@chapter@left
+            \IfBooleanTF{#1}{\@nure@orig@chapter*{#3}}{\@nure@orig@chapter{#3}}%
+            \let\clearpage\@nure@saved@clearpage
+            \let\cleardoublepage\@nure@saved@cleardoublepage
+            \@nure@chapter@center
+        \else\ifx\@nure@opt\@nure@kw@center
+            \@nure@chapter@center
+            \IfBooleanTF{#1}{\@nure@orig@chapter*{#3}}{\@nure@orig@chapter{#3}}%
+        \else
+            \@nure@chapter@center
+            \IfBooleanTF{#1}{\@nure@orig@chapter*{#3}}{\@nure@orig@chapter[#2]{#3}}%
+        \fi\fi
+    }%
+}
 
 \assignpagestyle{\chapter}{fancy}
-
-\titlespacing*{\chapter}
-    {0pt}
-    {-30pt}
-    {12pt}
-
-\titlespacing*{name=\chapter,numberless}
-    {0pt}
-    {-30pt}
-    {12pt}
 
 \titlecontents{chapter}
     [0pt]
@@ -196,7 +241,7 @@
 \titleformat{\section}[block]
     {\normalsize}
     {\hspace*{5ex}\thesection}
-    {1em}
+    {0.4em}
     {}[\global\@nure@inheadingfalse]
 
 \titlespacing*{\section}
@@ -216,7 +261,7 @@
 \titleformat{\subsection}[block]
     {\normalsize}
     {\hspace*{5ex}\thesubsection}
-    {1em}
+    {0.4em}
     {}[\global\@nure@inheadingfalse]
 
 \titlespacing*{\subsection}
@@ -236,7 +281,7 @@
 \titleformat{\subsubsection}[block]
     {\normalsize}
     {\hspace*{5ex}\thesubsubsection}
-    {1em}
+    {0.4em}
     {}[\global\@nure@inheadingfalse]
 
 \titlespacing*{\subsubsection}

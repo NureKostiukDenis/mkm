@@ -333,6 +333,7 @@ TSWLatexianTemp*
 *.log
 *.xlsx
 evshi_*
+pz2/01_student_works/**/*.pdf
 pz3/01_arxiv/results
 pz3/03_works
 pz4/library/Elicit - Sources.csv
