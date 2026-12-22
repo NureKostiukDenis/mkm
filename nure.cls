@@ -111,8 +111,8 @@
 % Абзацний відступ
 \setlength{\parindent}{5ex}
 \setlength{\parskip}{0pt}
-\clubpenalty=10000 
-\widowpenalty=10000
+\RequirePackage[defaultlines=3,all]{nowidow}
+\displaywidowpenalty=10000
 % Інтервал — полуторний
 \linespread{1.3}
 
