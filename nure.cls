@@ -189,13 +189,8 @@
         {}
         {0pt}
         {\hspace*{5ex}}[\global\@nure@inheadingfalse]%
-    \ifdim\pagetotal=0pt
-        \titlespacing*{\chapter}{0pt}{-30pt}{12pt}%
-        \titlespacing*{name=\chapter,numberless}{0pt}{-30pt}{12pt}%
-    \else
-        \titlespacing*{\chapter}{0pt}{12pt}{12pt}%
-        \titlespacing*{name=\chapter,numberless}{0pt}{12pt}{12pt}%
-    \fi
+    \titlespacing*{\chapter}{0pt}{0pt}{12pt}%
+    \titlespacing*{name=\chapter,numberless}{0pt}{0pt}{12pt}%
 }
 
 \@nure@chapter@center
@@ -208,6 +203,11 @@
     }{%
         \def\@nure@opt{#2}%
         \ifx\@nure@opt\@nure@kw@left
+            \par
+            \ifdim\pagetotal>0pt
+                \addpenalty{-300}%
+                \addvspace{12pt}%
+            \fi
             \let\@nure@saved@clearpage\clearpage
             \let\@nure@saved@cleardoublepage\cleardoublepage
             \let\clearpage\relax
