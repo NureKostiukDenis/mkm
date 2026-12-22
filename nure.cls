@@ -112,7 +112,7 @@
 \setlength{\parindent}{5ex}
 \setlength{\parskip}{0pt}
 \RequirePackage[defaultlines=3,all]{nowidow}
-\displaywidowpenalty=10000
+\displaywidowpenalty=1000
 % Інтервал — полуторний
 \linespread{1.3}
 
@@ -205,7 +205,6 @@
         \ifx\@nure@opt\@nure@kw@left
             \par
             \ifdim\pagetotal>0pt
-                \addpenalty{-300}%
                 \addvspace{12pt}%
             \fi
             \let\@nure@saved@clearpage\clearpage
