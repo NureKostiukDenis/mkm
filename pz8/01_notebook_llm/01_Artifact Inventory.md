@@ -2,6 +2,7 @@
 Date: 2026-12-21
 tags:
   - AI
+  - pz8
 Service: Notebook LLM
 Model: Auto
 Relevance:
